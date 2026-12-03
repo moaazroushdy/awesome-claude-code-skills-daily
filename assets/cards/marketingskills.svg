@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-label="marketingskills">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fcc419"/><stop offset="1" stop-color="#e8590c"/></linearGradient>
+<radialGradient id="r"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<style>.f{animation:fl 3.2s ease-in-out infinite;transform-box:fill-box}.s{animation:tw 2.4s ease-in-out infinite}.s2{animation:tw 2.4s ease-in-out .8s infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@keyframes tw{0%,100%{opacity:.2}50%{opacity:.95}}
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<rect width="640" height="220" rx="22" fill="url(#g)"/>
+<circle cx="130" cy="110" r="100" fill="url(#r)"/>
+<circle cx="130" cy="110" r="78" fill="#000" opacity=".16"/>
+<circle cx="600" cy="30" r="90" fill="#fff" opacity=".07"/><circle cx="520" cy="210" r="60" fill="#fff" opacity=".06"/>
+<circle class="s" cx="250" cy="34" r="3" fill="#fff"/><circle class="s2" cx="300" cy="190" r="2.5" fill="#fff"/><circle class="s" cx="590" cy="120" r="3" fill="#fff"/>
+<g transform="translate(130 110) scale(.95)"><g class="f"><path d="M-42 -34 H42 L10 4 V36 L-10 26 V4 Z" fill="#ffffff"/><circle cx="-24" cy="-50" r="5" fill="#ffe066"/><circle cx="0" cy="-54" r="5" fill="#ffe066"/><circle cx="24" cy="-50" r="5" fill="#ffe066"/></g></g>
+<text x="250" y="96" font-size="34" font-weight="800" fill="#fff">marketingskills</text>
+<text x="250" y="132" font-size="18" fill="#fff" opacity=".92">A full marketing team as skills</text>
+<rect x="250" y="156" width="94" height="32" rx="16" fill="#000" opacity=".28"/>
+<text x="268" y="178" font-size="16" font-weight="700" fill="#fff">★ ~64k</text>
+<text x="362" y="178" font-size="15" fill="#fff" opacity=".85">Marketing &amp; Business</text>
+</svg>
