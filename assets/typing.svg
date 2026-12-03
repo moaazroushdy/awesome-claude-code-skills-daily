@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="50" viewBox="0 0 900 50" role="img" aria-label="Ads, SEO, marketing, leads, video. Install in two lines.">
+<style>
+.t{font:600 22px Consolas,Menlo,monospace;fill:#58a6ff}
+.l{opacity:0;animation:show 15s infinite}
+.l1{animation-delay:0s}.l2{animation-delay:3s}.l3{animation-delay:6s}.l4{animation-delay:9s}.l5{animation-delay:12s}
+@keyframes show{0%{opacity:0}2%{opacity:1}18%{opacity:1}20%{opacity:0}100%{opacity:0}}
+.c{animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+</style>
+<text x="450" y="32" text-anchor="middle" class="t l l1">&gt; Ads audits that find wasted spend_</text>
+<text x="450" y="32" text-anchor="middle" class="t l l2">&gt; SEO skills that fix your site_</text>
+<text x="450" y="32" text-anchor="middle" class="t l l3">&gt; Marketing copy that converts_</text>
+<text x="450" y="32" text-anchor="middle" class="t l l4">&gt; Lead lists from Google Maps_</text>
+<text x="450" y="32" text-anchor="middle" class="t l l5">&gt; Long videos into short clips_</text>
+</svg>
