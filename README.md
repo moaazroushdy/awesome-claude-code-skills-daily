@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Awesome Claude Code Skills, updated daily" width="100%"/>
+<img src="assets/hero.svg" alt="Awesome Claude Code Skills, updated daily" width="100%"/>
 
 <img src="assets/typing.svg" alt="rotating tagline" width="100%"/>
 
