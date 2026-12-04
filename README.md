@@ -51,9 +51,54 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 ## 🔥 Today's new finds
 
 <!-- NEW-FINDS-START -->
-**Last updated:** 2026-12-03
+**Last updated:** 2026-12-04
 
-_No new entries yet. The first daily scan lands here at 10:00 AM Cairo time._
+
+### 🧩 caveman
+
+![caveman](assets/cards/new.svg)
+
+**⭐ Stars:** ~125k · **🔗 Link:** [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A skill and local proxy that makes coding agents answer in fewer words and read less tool output, while the original text stays recoverable.
+
+**🎯 Use it to:** Cut your token bill on long Claude Code sessions.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/JuliusBrussee/caveman/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/JuliusBrussee/caveman for me`
+- ⌨️ One line: `npx @caveman-ai/cli@latest`
+
+### 🧩 SkillSpector
+
+![SkillSpector](assets/cards/new.svg)
+
+**⭐ Stars:** ~29k · **🔗 Link:** [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A security scanner from NVIDIA that checks agent skills for prompt injection, data theft and risky supply-chain patterns before you install them.
+
+**🎯 Use it to:** Vet any skill from this list before you trust it.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/NVIDIA/SkillSpector/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/NVIDIA/SkillSpector for me`
+- ⌨️ One line: `git clone https://github.com/NVIDIA/SkillSpector`
+
+### 🧩 Agentic Awesome Skills
+
+![Agentic Awesome Skills](assets/cards/new.svg)
+
+**⭐ Stars:** ~51k · **🔗 Link:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A large library of 3,000+ ready-made SKILL.md playbooks for Claude Code, Codex, Cursor and Gemini CLI, with a searchable catalog.
+
+**🎯 Use it to:** Browse for a skill that fits your task instead of writing one.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/sickn33/agentic-awesome-skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/sickn33/agentic-awesome-skills for me`
+- ⌨️ One line: `npx degit sickn33/agentic-awesome-skills ~/.claude/skills/agentic-awesome-skills`
+
 <!-- NEW-FINDS-END -->
 
 
@@ -111,7 +156,7 @@ _No new entries yet. The first daily scan lands here at 10:00 AM Cairo time._
 
 ![claude-seo](assets/cards/claude-seo.svg)
 
-**⭐ Stars:** ~34k · **🔗 Link:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~34.6k · **🔗 Link:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** An SEO skill with many sub-skills for technical checks, schema, local and international SEO, and reports.
 
@@ -126,7 +171,7 @@ _No new entries yet. The first daily scan lands here at 10:00 AM Cairo time._
 
 ![knowledge-work-plugins](assets/cards/knowledge-work-plugins.svg)
 
-**⭐ Stars:** ~37k · **🔗 Link:** [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~37.6k · **🔗 Link:** [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** Anthropic's own plugins for office and knowledge work.
 
@@ -159,7 +204,7 @@ _No new entries yet. The first daily scan lands here at 10:00 AM Cairo time._
 
 ![claude-task-master](assets/cards/claude-task-master.svg)
 
-**⭐ Stars:** ~28.5k · **🔗 Link:** [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~28.6k · **🔗 Link:** [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A task manager that breaks a project spec into steps an AI coding tool can follow.
 
@@ -174,7 +219,7 @@ _No new entries yet. The first daily scan lands here at 10:00 AM Cairo time._
 
 ![last30days-skill](assets/cards/last30days-skill.svg)
 
-**⭐ Stars:** ~80k · **🔗 Link:** [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~80.4k · **🔗 Link:** [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** Researches any topic across Reddit, X, YouTube, TikTok, Hacker News and more.
 
@@ -192,7 +237,7 @@ _No new entries yet. The first daily scan lands here at 10:00 AM Cairo time._
 
 ![google-maps-scraper](assets/cards/google-maps-scraper.svg)
 
-**⭐ Stars:** ~8.5k · **🔗 Link:** [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) · **🏷️ Category:** Leads & Sales
+**⭐ Stars:** ~8.6k · **🔗 Link:** [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) · **🏷️ Category:** Leads & Sales
 
 **🧩 What it is:** Pulls business listings from Google Maps into CSV or JSON: phones, sites, ratings, reviews.
 
@@ -222,7 +267,7 @@ _No new entries yet. The first daily scan lands here at 10:00 AM Cairo time._
 
 ![sellbird](assets/cards/sellbird.svg)
 
-**⭐ Stars:** ~8k · **🔗 Link:** [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) · **🏷️ Category:** Leads & Sales
+**⭐ Stars:** ~8.2k · **🔗 Link:** [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) · **🏷️ Category:** Leads & Sales
 
 **🧩 What it is:** Open-source outreach tool: finds companies and decision makers, checks emails, writes and sends cold email, handles replies.
 
@@ -237,7 +282,7 @@ _No new entries yet. The first daily scan lands here at 10:00 AM Cairo time._
 
 ![autoclip](assets/cards/autoclip.svg)
 
-**⭐ Stars:** ~21k · **🔗 Link:** [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) · **🏷️ Category:** Leads & Sales
+**⭐ Stars:** ~21.8k · **🔗 Link:** [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) · **🏷️ Category:** Leads & Sales
 
 **🧩 What it is:** A local-first tool that cuts podcasts, interviews and courses into short clips with captions and cover text.
 
