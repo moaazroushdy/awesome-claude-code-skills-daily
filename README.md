@@ -99,6 +99,142 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 💬 Ask Claude: `Install the skill from https://github.com/sickn33/agentic-awesome-skills for me`
 - ⌨️ One line: `npx degit sickn33/agentic-awesome-skills ~/.claude/skills/agentic-awesome-skills`
 
+
+### 🧩 Frontend Design
+
+![Frontend Design](assets/cards/new.svg)
+
+**⭐ Stars:** ~204k · **🔗 Link:** [anthropics/skills/skills/frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A skill from Anthropic that pushes Claude to pick a clear look, fonts and colors for a page instead of a generic template. Stars are for the whole skills repo.
+
+**🎯 Use it to:** Get a website or app screen that looks designed, not default.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/anthropics/skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/anthropics/skills/tree/main/skills/frontend-design for me`
+- ⌨️ One line: `npx degit anthropics/skills/skills/frontend-design ~/.claude/skills/frontend-design`
+
+### 🧩 Skill Creator
+
+![Skill Creator](assets/cards/new.svg)
+
+**⭐ Stars:** ~204k · **🔗 Link:** [anthropics/skills/skills/skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A skill that walks Claude through writing a new skill, testing it with sample prompts and improving it. Stars are for the whole skills repo.
+
+**🎯 Use it to:** Turn a job you repeat into your own skill.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/anthropics/skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/anthropics/skills/tree/main/skills/skill-creator for me`
+- ⌨️ One line: `npx degit anthropics/skills/skills/skill-creator ~/.claude/skills/skill-creator`
+
+### 🧩 MCP Builder
+
+![MCP Builder](assets/cards/new.svg)
+
+**⭐ Stars:** ~204k · **🔗 Link:** [anthropics/skills/skills/mcp-builder](https://github.com/anthropics/skills/tree/main/skills/mcp-builder) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A guide skill for building an MCP server, the plug that lets Claude use an outside service or API, in Python or TypeScript. Stars are for the whole skills repo.
+
+**🎯 Use it to:** Connect Claude to a tool or API you use.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/anthropics/skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/anthropics/skills/tree/main/skills/mcp-builder for me`
+- ⌨️ One line: `npx degit anthropics/skills/skills/mcp-builder ~/.claude/skills/mcp-builder`
+
+### 🧩 Webapp Testing
+
+![Webapp Testing](assets/cards/new.svg)
+
+**⭐ Stars:** ~204k · **🔗 Link:** [anthropics/skills/skills/webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A skill that tests a web app running on your machine with Playwright: clicks through it, takes screenshots and reads browser logs. Stars are for the whole skills repo.
+
+**🎯 Use it to:** Check that your site works before you ship it.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/anthropics/skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/anthropics/skills/tree/main/skills/webapp-testing for me`
+- ⌨️ One line: `npx degit anthropics/skills/skills/webapp-testing ~/.claude/skills/webapp-testing`
+
+### 🧩 Systematic Debugging
+
+![Systematic Debugging](assets/cards/new.svg)
+
+**⭐ Stars:** ~333k · **🔗 Link:** [obra/superpowers/skills/systematic-debugging](https://github.com/obra/superpowers/tree/main/skills/systematic-debugging) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A skill that makes Claude find the real cause of a bug first, then fix it, instead of guessing at patches. Stars are for the whole superpowers repo.
+
+**🎯 Use it to:** Stop fix-and-pray loops on bugs and failing tests.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/obra/superpowers/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/obra/superpowers/tree/main/skills/systematic-debugging for me`
+- ⌨️ One line: `npx degit obra/superpowers/skills/systematic-debugging ~/.claude/skills/systematic-debugging`
+
+### 🧩 Verification Before Completion
+
+![Verification Before Completion](assets/cards/new.svg)
+
+**⭐ Stars:** ~333k · **🔗 Link:** [obra/superpowers/skills/verification-before-completion](https://github.com/obra/superpowers/tree/main/skills/verification-before-completion) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A skill that stops Claude from saying work is done until it has run the checks and read the output. Stars are for the whole superpowers repo.
+
+**🎯 Use it to:** Trust "done" only when there is proof.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/obra/superpowers/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/obra/superpowers/tree/main/skills/verification-before-completion for me`
+- ⌨️ One line: `npx degit obra/superpowers/skills/verification-before-completion ~/.claude/skills/verification-before-completion`
+
+### 🧩 Copywriting
+
+![Copywriting](assets/cards/new.svg)
+
+**⭐ Stars:** ~64k · **🔗 Link:** [coreyhaines31/marketingskills/skills/copywriting](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting) · **🏷️ Category:** Marketing & Business
+
+**🧩 What it is:** A skill for writing or rewriting page copy (homepage, landing, pricing) and choosing which headline and promise to lead with. Stars are for the whole marketingskills repo.
+
+**🎯 Use it to:** Write a landing page that says one clear thing and asks for the click.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/coreyhaines31/marketingskills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting for me`
+- ⌨️ One line: `npx degit coreyhaines31/marketingskills/skills/copywriting ~/.claude/skills/copywriting`
+
+### 🧩 Conversion Rate Optimization (CRO)
+
+![Conversion Rate Optimization (CRO)](assets/cards/new.svg)
+
+**⭐ Stars:** ~64k · **🔗 Link:** [coreyhaines31/marketingskills/skills/cro](https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro) · **🏷️ Category:** Marketing & Business
+
+**🧩 What it is:** A skill that reviews a page or form and tells you what to change first to get more sign-ups or sales. Stars are for the whole marketingskills repo.
+
+**🎯 Use it to:** Find out why a page is not converting.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/coreyhaines31/marketingskills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro for me`
+- ⌨️ One line: `npx degit coreyhaines31/marketingskills/skills/cro ~/.claude/skills/cro`
+
+### 🧩 Remotion Create
+
+![Remotion Create](assets/cards/new.svg)
+
+**⭐ Stars:** ~8.6k · **🔗 Link:** [remotion-dev/skills/skills/remotion-create](https://github.com/remotion-dev/skills/tree/main/skills/remotion-create) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A skill from the Remotion team that starts a new video project in React, for example a promo clip, using code instead of an editor.
+
+**🎯 Use it to:** Make an animated video from a one-line prompt.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/remotion-dev/skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/remotion-dev/skills/tree/main/skills/remotion-create for me`
+- ⌨️ One line: `npx skills add remotion-dev/skills`
+
 <!-- NEW-FINDS-END -->
 
 
