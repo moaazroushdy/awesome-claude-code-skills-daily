@@ -51,67 +51,67 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 ## 🔥 Today's new finds
 
 <!-- NEW-FINDS-START -->
-**Last updated:** 2026-12-05
+**Last updated:** 2026-12-06
 
-### 🧩 claude-mem
+### 🧩 Skills for Real Engineers (mattpocock)
 
-![claude-mem](assets/cards/new.svg)
+![Skills for Real Engineers (mattpocock)](assets/cards/new.svg)
 
-**⭐ Stars:** ~122k · **🔗 Link:** [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~341k · **🔗 Link:** [mattpocock/skills](https://github.com/mattpocock/skills) · **🏷️ Category:** Dev & Skills
 
-**🧩 What it is:** Remembers what Claude did in past sessions, shrinks it down and feeds the useful parts back into your next session.
+**🧩 What it is:** A set of small, practical engineering skills from a well-known TypeScript teacher: how to plan a feature, review code and keep the work honest. Built to be adapted, not obeyed.
 
-**🎯 Use it to:** Stop re-explaining your project every time you open Claude Code.
-
-**📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/thedotmack/claude-mem/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/thedotmack/claude-mem for me`
-- ⌨️ One line: `git clone https://github.com/thedotmack/claude-mem`
-
-### 🧩 awesome-design-md
-
-![awesome-design-md](assets/cards/new.svg)
-
-**⭐ Stars:** ~134k · **🔗 Link:** [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) · **🏷️ Category:** Dev & Skills
-
-**🧩 What it is:** A library of plain DESIGN.md files that describe the look of well-known sites. You drop one into your project and the agent builds matching screens.
-
-**🎯 Use it to:** Get a page that looks like a brand you like without a designer.
+**🎯 Use it to:** Get steady engineering habits into Claude instead of vibe coding.
 
 **📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/VoltAgent/awesome-design-md/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/VoltAgent/awesome-design-md for me`
-- ⌨️ One line: `git clone https://github.com/VoltAgent/awesome-design-md`
+- 🖱️ Download: [ZIP](https://github.com/mattpocock/skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/mattpocock/skills for me`
+- ⌨️ One line: `claude plugin install mattpocock-skills@claude-plugins-official`
 
-### 🧩 agents (wshobson)
+### 🧩 Understand Anything
 
-![agents (wshobson)](assets/cards/new.svg)
+![Understand Anything](assets/cards/new.svg)
 
-**⭐ Stars:** ~43.2k · **🔗 Link:** [wshobson/agents](https://github.com/wshobson/agents) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~95.5k · **🔗 Link:** [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) · **🏷️ Category:** Dev & Skills
 
-**🧩 What it is:** A big catalog of ready-made plugins, agents, skills and commands for Claude Code and other coding tools, covering code review, testing and infrastructure.
+**🧩 What it is:** A plugin that reads a whole codebase and turns it into an interactive knowledge graph you can click through, search and ask questions about.
 
-**🎯 Use it to:** Add a specialist helper for a task instead of building it yourself.
-
-**📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/wshobson/agents/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/wshobson/agents for me`
-- ⌨️ One line: `git clone https://github.com/wshobson/agents`
-
-### 🧩 Claude Code Skills & Plugins (alirezarezvani)
-
-![Claude Code Skills & Plugins (alirezarezvani)](assets/cards/new.svg)
-
-**⭐ Stars:** ~30.9k · **🔗 Link:** [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) · **🏷️ Category:** Marketing & Business
-
-**🧩 What it is:** Hundreds of skills across engineering, product, marketing and finance, with an install route for Claude Code and a dozen other agents.
-
-**🎯 Use it to:** Pick business-side skills (marketing, product, finance) from one place.
+**🎯 Use it to:** Get oriented in an unfamiliar codebase in minutes instead of days.
 
 **📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/alirezarezvani/claude-skills/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/alirezarezvani/claude-skills for me`
-- ⌨️ One line: `git clone https://github.com/alirezarezvani/claude-skills`
+- 🖱️ Download: [ZIP](https://github.com/Egonex-AI/Understand-Anything/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/Egonex-AI/Understand-Anything for me`
+- ⌨️ One line: `git clone https://github.com/Egonex-AI/Understand-Anything`
+
+### 🧩 Obsidian Skills
+
+![Obsidian Skills](assets/cards/new.svg)
+
+**⭐ Stars:** ~56.5k · **🔗 Link:** [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** Official skills from the Obsidian team that teach an agent to work with Obsidian notes and open formats like Markdown, Bases and JSON Canvas.
+
+**🎯 Use it to:** Let Claude read, organise and write your notes and knowledge base.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/obsidianmd/obsidian-skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/obsidianmd/obsidian-skills for me`
+- ⌨️ One line: `claude plugin marketplace add obsidianmd/obsidian-skills`
+
+### 🧩 Awesome Agent Skills (VoltAgent)
+
+![Awesome Agent Skills (VoltAgent)](assets/cards/new.svg)
+
+**⭐ Stars:** ~37.8k · **🔗 Link:** [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A hand-picked collection of 1,000+ agent skills from real engineering teams, with install paths for Claude Code, Codex, Gemini CLI, Cursor and more.
+
+**🎯 Use it to:** Find a proven skill from a real team before writing your own.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/VoltAgent/awesome-agent-skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/VoltAgent/awesome-agent-skills for me`
+- ⌨️ One line: `git clone https://github.com/VoltAgent/awesome-agent-skills`
 
 <!-- NEW-FINDS-END -->
 
@@ -122,7 +122,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![claude-ads](assets/cards/claude-ads.svg)
 
-**⭐ Stars:** ~11.5k · **🔗 Link:** [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) · **🏷️ Category:** Ads
+**⭐ Stars:** ~11.6k · **🔗 Link:** [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) · **🏷️ Category:** Ads
 
 **🧩 What it is:** An ad-audit skill covering 12 platforms, including Google, Meta, YouTube, LinkedIn and TikTok. It checks an account against evidence and produces structured reports.
 
@@ -140,7 +140,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![marketingskills](assets/cards/marketingskills.svg)
 
-**⭐ Stars:** ~64.4k · **🔗 Link:** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~64.6k · **🔗 Link:** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** A big pack of marketing skills: conversion work, copywriting, SEO, analytics and growth engineering.
 
@@ -170,7 +170,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![claude-seo](assets/cards/claude-seo.svg)
 
-**⭐ Stars:** ~34.7k · **🔗 Link:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~34.8k · **🔗 Link:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** An SEO skill with many sub-skills for technical checks, schema, local and international SEO, and reports.
 
@@ -200,7 +200,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Copywriting](assets/cards/new.svg)
 
-**⭐ Stars:** ~64.4k · **🔗 Link:** [coreyhaines31/marketingskills/skills/copywriting](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~64.6k · **🔗 Link:** [coreyhaines31/marketingskills/skills/copywriting](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** A skill for writing or rewriting page copy (homepage, landing, pricing) and choosing which headline and promise to lead with. Stars are for the whole marketingskills repo.
 
@@ -215,7 +215,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Conversion Rate Optimization (CRO)](assets/cards/new.svg)
 
-**⭐ Stars:** ~64.4k · **🔗 Link:** [coreyhaines31/marketingskills/skills/cro](https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~64.6k · **🔗 Link:** [coreyhaines31/marketingskills/skills/cro](https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** A skill that reviews a page or form and tells you what to change first to get more sign-ups or sales. Stars are for the whole marketingskills repo.
 
@@ -226,13 +226,28 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 💬 Ask Claude: `Install the skill from https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro for me`
 - ⌨️ One line: `npx degit coreyhaines31/marketingskills/skills/cro ~/.claude/skills/cro`
 
+### 📈 Claude Code Skills & Plugins (alirezarezvani)
+
+![Claude Code Skills & Plugins (alirezarezvani)](assets/cards/new.svg)
+
+**⭐ Stars:** ~31k · **🔗 Link:** [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) · **🏷️ Category:** Marketing & Business
+
+**🧩 What it is:** Hundreds of skills across engineering, product, marketing and finance, with an install route for Claude Code and a dozen other agents.
+
+**🎯 Use it to:** Pick business-side skills (marketing, product, finance) from one place.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/alirezarezvani/claude-skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/alirezarezvani/claude-skills for me`
+- ⌨️ One line: `git clone https://github.com/alirezarezvani/claude-skills`
+
 ## 🛠️ Dev & Skills
 
 ### 🛠️ anthropics/skills
 
 ![anthropics/skills](assets/cards/anthropics-skills.svg)
 
-**⭐ Stars:** ~204k · **🔗 Link:** [anthropics/skills](https://github.com/anthropics/skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~205k · **🔗 Link:** [anthropics/skills](https://github.com/anthropics/skills) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** The official public skills repo and the best template for how a skill is built.
 
@@ -262,7 +277,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![last30days-skill](assets/cards/last30days-skill.svg)
 
-**⭐ Stars:** ~80.8k · **🔗 Link:** [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~81.2k · **🔗 Link:** [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** Researches any topic across Reddit, X, YouTube, TikTok, Hacker News and more.
 
@@ -292,7 +307,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![SkillSpector](assets/cards/new.svg)
 
-**⭐ Stars:** ~28.8k · **🔗 Link:** [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~28.9k · **🔗 Link:** [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A security scanner from NVIDIA that checks agent skills for prompt injection, data theft and risky supply-chain patterns before you install them.
 
@@ -307,7 +322,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Agentic Awesome Skills](assets/cards/new.svg)
 
-**⭐ Stars:** ~50.8k · **🔗 Link:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~50.9k · **🔗 Link:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A large library of 3,000+ ready-made SKILL.md playbooks for Claude Code, Codex, Cursor and Gemini CLI, with a searchable catalog.
 
@@ -322,7 +337,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Frontend Design](assets/cards/new.svg)
 
-**⭐ Stars:** ~204k · **🔗 Link:** [anthropics/skills/skills/frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~205k · **🔗 Link:** [anthropics/skills/skills/frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A skill from Anthropic that pushes Claude to pick a clear look, fonts and colors for a page instead of a generic template. Stars are for the whole skills repo.
 
@@ -337,7 +352,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Skill Creator](assets/cards/new.svg)
 
-**⭐ Stars:** ~204k · **🔗 Link:** [anthropics/skills/skills/skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~205k · **🔗 Link:** [anthropics/skills/skills/skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A skill that walks Claude through writing a new skill, testing it with sample prompts and improving it. Stars are for the whole skills repo.
 
@@ -352,7 +367,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![MCP Builder](assets/cards/new.svg)
 
-**⭐ Stars:** ~204k · **🔗 Link:** [anthropics/skills/skills/mcp-builder](https://github.com/anthropics/skills/tree/main/skills/mcp-builder) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~205k · **🔗 Link:** [anthropics/skills/skills/mcp-builder](https://github.com/anthropics/skills/tree/main/skills/mcp-builder) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A guide skill for building an MCP server, the plug that lets Claude use an outside service or API, in Python or TypeScript. Stars are for the whole skills repo.
 
@@ -367,7 +382,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Webapp Testing](assets/cards/new.svg)
 
-**⭐ Stars:** ~204k · **🔗 Link:** [anthropics/skills/skills/webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~205k · **🔗 Link:** [anthropics/skills/skills/webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A skill that tests a web app running on your machine with Playwright: clicks through it, takes screenshots and reads browser logs. Stars are for the whole skills repo.
 
@@ -412,7 +427,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Remotion Create](assets/cards/new.svg)
 
-**⭐ Stars:** ~8.8k · **🔗 Link:** [remotion-dev/skills/skills/remotion-create](https://github.com/remotion-dev/skills/tree/main/skills/remotion-create) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~8.9k · **🔗 Link:** [remotion-dev/skills/skills/remotion-create](https://github.com/remotion-dev/skills/tree/main/skills/remotion-create) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A skill from the Remotion team that starts a new video project in React, for example a promo clip, using code instead of an editor.
 
@@ -422,6 +437,51 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 🖱️ Download: [ZIP](https://github.com/remotion-dev/skills/archive/HEAD.zip)
 - 💬 Ask Claude: `Install the skill from https://github.com/remotion-dev/skills/tree/main/skills/remotion-create for me`
 - ⌨️ One line: `npx skills add remotion-dev/skills`
+
+### 🛠️ claude-mem
+
+![claude-mem](assets/cards/new.svg)
+
+**⭐ Stars:** ~122k · **🔗 Link:** [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** Remembers what Claude did in past sessions, shrinks it down and feeds the useful parts back into your next session.
+
+**🎯 Use it to:** Stop re-explaining your project every time you open Claude Code.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/thedotmack/claude-mem/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/thedotmack/claude-mem for me`
+- ⌨️ One line: `git clone https://github.com/thedotmack/claude-mem`
+
+### 🛠️ awesome-design-md
+
+![awesome-design-md](assets/cards/new.svg)
+
+**⭐ Stars:** ~135k · **🔗 Link:** [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A library of plain DESIGN.md files that describe the look of well-known sites. You drop one into your project and the agent builds matching screens.
+
+**🎯 Use it to:** Get a page that looks like a brand you like without a designer.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/VoltAgent/awesome-design-md/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/VoltAgent/awesome-design-md for me`
+- ⌨️ One line: `git clone https://github.com/VoltAgent/awesome-design-md`
+
+### 🛠️ agents (wshobson)
+
+![agents (wshobson)](assets/cards/new.svg)
+
+**⭐ Stars:** ~43.2k · **🔗 Link:** [wshobson/agents](https://github.com/wshobson/agents) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A big catalog of ready-made plugins, agents, skills and commands for Claude Code and other coding tools, covering code review, testing and infrastructure.
+
+**🎯 Use it to:** Add a specialist helper for a task instead of building it yourself.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/wshobson/agents/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/wshobson/agents for me`
+- ⌨️ One line: `git clone https://github.com/wshobson/agents`
 
 ## 🎯 Leads & Sales
 
@@ -459,7 +519,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![sellbird](assets/cards/sellbird.svg)
 
-**⭐ Stars:** ~8.4k · **🔗 Link:** [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) · **🏷️ Category:** Leads & Sales
+**⭐ Stars:** ~8.6k · **🔗 Link:** [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) · **🏷️ Category:** Leads & Sales
 
 **🧩 What it is:** Open-source outreach tool: finds companies and decision makers, checks emails, writes and sends cold email, handles replies.
 
@@ -474,7 +534,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![autoclip](assets/cards/autoclip.svg)
 
-**⭐ Stars:** ~22.2k · **🔗 Link:** [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) · **🏷️ Category:** Leads & Sales
+**⭐ Stars:** ~22.4k · **🔗 Link:** [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) · **🏷️ Category:** Leads & Sales
 
 **🧩 What it is:** A local-first tool that cuts podcasts, interviews and courses into short clips with captions and cover text.
 
