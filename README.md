@@ -51,52 +51,52 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 ## 🔥 Today's new finds
 
 <!-- NEW-FINDS-START -->
-**Last updated:** 2026-12-09
+**Last updated:** 2026-12-10
 
-### 🧩 HyperFrames
+### 🧩 Hallmark
 
-![HyperFrames](assets/cards/new.svg)
+![Hallmark](assets/cards/new.svg)
 
-**⭐ Stars:** ~97.6k · **🔗 Link:** [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~69k · **🔗 Link:** [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · **🏷️ Category:** Dev & Skills
 
-**🧩 What it is:** HeyGen's open-source video editor: describe a clip or write HTML and CSS, then render a real MP4 you can still edit down to the frame. A browser Studio needs no install.
+**🧩 What it is:** A design skill from Together AI that picks one of fifty material themes, builds the page around the action the visitor came to do, then checks the result in a real browser against contrast, focus and phone-layout rules.
 
-**🎯 Use it to:** Turn a script into a rendered video without a timeline editor.
-
-**📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/heygen-com/hyperframes/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/heygen-com/hyperframes for me`
-- ⌨️ One line: `npx skills add heygen-com/hyperframes`
-
-### 🧩 Career Ops
-
-![Career Ops](assets/cards/new.svg)
-
-**⭐ Stars:** ~87.4k · **🔗 Link:** [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) · **🏷️ Category:** Leads & Sales
-
-**🧩 What it is:** An open-source job search agent: it scans job boards, scores every posting 1-5 against your CV before you apply, then tailors an ATS-friendly CV and cover letter and tracks what you sent.
-
-**🎯 Use it to:** Stop applying blind and only work the roles that score well.
+**🎯 Use it to:** Build a landing page that does not look AI-generated.
 
 **📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/career-ops-hq/career-ops/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/career-ops-hq/career-ops for me`
-- ⌨️ One line: `npx @santifer/career-ops init`
+- 🖱️ Download: [ZIP](https://github.com/Nutlope/hallmark/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/Nutlope/hallmark for me`
+- ⌨️ One line: `npx skills add nutlope/hallmark -g`
 
-### 🧩 Humanizer
+### 🧩 Impeccable
 
-![Humanizer](assets/cards/new.svg)
+![Impeccable](assets/cards/new.svg)
 
-**⭐ Stars:** ~78.4k · **🔗 Link:** [blader/humanizer](https://github.com/blader/humanizer) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~124k · **🔗 Link:** [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · **🏷️ Category:** Dev & Skills
 
-**🧩 What it is:** A skill built on Wikipedia's guide to spotting AI writing. It rewrites the tells, like the "not just X but Y" line and the staged run-up, so text reads like a person wrote it without changing what it says.
+**🧩 What it is:** A design vocabulary for coding agents: it installs a set of skills plus a detect command that scans a folder or a live URL and points at the slop. The README shows the same brief built with and without it.
 
-**🎯 Use it to:** Make a LinkedIn post or a cold email stop sounding machine-written.
+**🎯 Use it to:** Audit a page you already shipped and get a list of what to fix.
 
 **📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/blader/humanizer/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/blader/humanizer for me`
-- ⌨️ One line: `npx skills add blader/humanizer`
+- 🖱️ Download: [ZIP](https://github.com/pbakaus/impeccable/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/pbakaus/impeccable for me`
+- ⌨️ One line: `npx impeccable install`
+
+### 🧩 gstack
+
+![gstack](assets/cards/new.svg)
+
+**⭐ Stars:** ~143k · **🔗 Link:** [garrytan/gstack](https://github.com/garrytan/gstack) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A small engineering team inside the agent: a partner that pushes back on the idea, a reviewer that reads the diff for blocking bugs, a guard that stops destructive commands, and a PR that carries its own evidence. Its README publishes the eval numbers.
+
+**🎯 Use it to:** Ship agent-written code without finding out in production.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/garrytan/gstack/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/garrytan/gstack for me`
+- ⌨️ One line: `git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup`
 
 <!-- NEW-FINDS-END -->
 
@@ -107,7 +107,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![claude-ads](assets/cards/claude-ads.svg)
 
-**⭐ Stars:** ~11.6k · **🔗 Link:** [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) · **🏷️ Category:** Ads
+**⭐ Stars:** ~11.7k · **🔗 Link:** [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) · **🏷️ Category:** Ads
 
 **🧩 What it is:** An ad-audit skill covering 12 platforms, including Google, Meta, YouTube, LinkedIn and TikTok. It checks an account against evidence and produces structured reports.
 
@@ -155,7 +155,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![claude-seo](assets/cards/claude-seo.svg)
 
-**⭐ Stars:** ~35.2k · **🔗 Link:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~35.3k · **🔗 Link:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** An SEO skill with many sub-skills for technical checks, schema, local and international SEO, and reports.
 
@@ -241,6 +241,21 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 💬 Ask Claude: `Install the skill from https://github.com/titanwings/distilly for me`
 - ⌨️ One line: `npx degit titanwings/distilly ~/.claude/skills/distilly`
 
+### 📈 Humanizer
+
+![Humanizer](assets/cards/new.svg)
+
+**⭐ Stars:** ~78.4k · **🔗 Link:** [blader/humanizer](https://github.com/blader/humanizer) · **🏷️ Category:** Marketing & Business
+
+**🧩 What it is:** A skill built on Wikipedia's guide to spotting AI writing. It rewrites the tells, like the "not just X but Y" line and the staged run-up, so text reads like a person wrote it without changing what it says.
+
+**🎯 Use it to:** Make a LinkedIn post or a cold email stop sounding machine-written.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/blader/humanizer/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/blader/humanizer for me`
+- ⌨️ One line: `npx skills add blader/humanizer`
+
 ## 🛠️ Dev & Skills
 
 ### 🛠️ anthropics/skills
@@ -307,7 +322,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![SkillSpector](assets/cards/new.svg)
 
-**⭐ Stars:** ~29.2k · **🔗 Link:** [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~29.3k · **🔗 Link:** [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A security scanner from NVIDIA that checks agent skills for prompt injection, data theft and risky supply-chain patterns before you install them.
 
@@ -517,7 +532,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Obsidian Skills](assets/cards/new.svg)
 
-**⭐ Stars:** ~57.5k · **🔗 Link:** [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~57.7k · **🔗 Link:** [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** Official skills from the Obsidian team that teach an agent to work with Obsidian notes and open formats like Markdown, Bases and JSON Canvas.
 
@@ -532,7 +547,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Awesome Agent Skills (VoltAgent)](assets/cards/new.svg)
 
-**⭐ Stars:** ~37.9k · **🔗 Link:** [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~38k · **🔗 Link:** [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A hand-picked collection of 1,000+ agent skills from real engineering teams, with install paths for Claude Code, Codex, Gemini CLI, Cursor and more.
 
@@ -547,7 +562,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Chrome DevTools MCP](assets/cards/new.svg)
 
-**⭐ Stars:** ~62.4k · **🔗 Link:** [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~63.1k · **🔗 Link:** [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** From the Chrome team: an MCP server that lets your coding agent drive and inspect a real Chrome window, so it can read console errors, watch network calls and measure page speed.
 
@@ -562,7 +577,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Planning with Files](assets/cards/new.svg)
 
-**⭐ Stars:** ~28.4k · **🔗 Link:** [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~28.5k · **🔗 Link:** [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A skill that forces the agent to write its plan, findings and progress into Markdown files, so after a /clear or a wiped context it picks up where it stopped.
 
@@ -633,6 +648,21 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 💬 Ask Claude: `Install the skill from https://github.com/JimLiu/baoyu-skills for me`
 - ⌨️ One line: `npx degit JimLiu/baoyu-skills ~/.claude/skills/baoyu-skills`
 
+### 🛠️ HyperFrames
+
+![HyperFrames](assets/cards/new.svg)
+
+**⭐ Stars:** ~97.6k · **🔗 Link:** [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** HeyGen's open-source video editor: describe a clip or write HTML and CSS, then render a real MP4 you can still edit down to the frame. A browser Studio needs no install.
+
+**🎯 Use it to:** Turn a script into a rendered video without a timeline editor.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/heygen-com/hyperframes/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/heygen-com/hyperframes for me`
+- ⌨️ One line: `npx skills add heygen-com/hyperframes`
+
 ## 🎯 Leads & Sales
 
 ### 🎯 google-maps-scraper
@@ -696,6 +726,21 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - ⌨️ One line: `git clone https://github.com/zhouxiaoka/autoclip && cd autoclip`
 
 <img src="assets/divider.svg" width="100%" alt=""/>
+
+### 🎯 Career Ops
+
+![Career Ops](assets/cards/new.svg)
+
+**⭐ Stars:** ~87.4k · **🔗 Link:** [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) · **🏷️ Category:** Leads & Sales
+
+**🧩 What it is:** An open-source job search agent: it scans job boards, scores every posting 1-5 against your CV before you apply, then tailors an ATS-friendly CV and cover letter and tracks what you sent.
+
+**🎯 Use it to:** Stop applying blind and only work the roles that score well.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/career-ops-hq/career-ops/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/career-ops-hq/career-ops for me`
+- ⌨️ One line: `npx @santifer/career-ops init`
 
 ## 🔄 How the daily update works
 
