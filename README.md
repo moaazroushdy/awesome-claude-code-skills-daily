@@ -48,6 +48,25 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
+## 📌 Pinned
+
+### 🧩 Impeccable
+
+![Impeccable](assets/cards/new.svg)
+
+**⭐ Stars:** ~124k · **🔗 Link:** [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A design vocabulary for coding agents: it installs a set of skills plus a detect command that scans a folder or a live URL and points at the slop. The README shows the same brief built with and without it.
+
+**🎯 Use it to:** Audit a page you already shipped and get a list of what to fix.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/pbakaus/impeccable/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/pbakaus/impeccable for me`
+- ⌨️ One line: `npx impeccable install`
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 ## 🔥 Today's new finds
 
 <!-- NEW-FINDS-START -->
@@ -67,21 +86,6 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 🖱️ Download: [ZIP](https://github.com/Nutlope/hallmark/archive/HEAD.zip)
 - 💬 Ask Claude: `Install the skill from https://github.com/Nutlope/hallmark for me`
 - ⌨️ One line: `npx skills add nutlope/hallmark -g`
-
-### 🧩 Impeccable
-
-![Impeccable](assets/cards/new.svg)
-
-**⭐ Stars:** ~124k · **🔗 Link:** [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · **🏷️ Category:** Dev & Skills
-
-**🧩 What it is:** A design vocabulary for coding agents: it installs a set of skills plus a detect command that scans a folder or a live URL and points at the slop. The README shows the same brief built with and without it.
-
-**🎯 Use it to:** Audit a page you already shipped and get a list of what to fix.
-
-**📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/pbakaus/impeccable/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/pbakaus/impeccable for me`
-- ⌨️ One line: `npx impeccable install`
 
 ### 🧩 gstack
 
