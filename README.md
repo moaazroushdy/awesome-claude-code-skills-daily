@@ -70,37 +70,52 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 ## 🔥 Today's new finds
 
 <!-- NEW-FINDS-START -->
-**Last updated:** 2026-12-10
+**Last updated:** 2026-12-11
 
-### 🧩 Hallmark
+### 🧩 ponytail
 
-![Hallmark](assets/cards/new.svg)
+![ponytail](assets/cards/new.svg)
 
-**⭐ Stars:** ~69k · **🔗 Link:** [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~209k · **🔗 Link:** [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) · **🏷️ Category:** Dev & Skills
 
-**🧩 What it is:** A design skill from Together AI that picks one of fifty material themes, builds the page around the action the visitor came to do, then checks the result in a real browser against contrast, focus and phone-layout rules.
+**🧩 What it is:** A skill built around the laziest senior developer in the room: it deletes before it writes. The README publishes a benchmark on the same agent with and without it - 53% less code, 41% less time, and risky logic shipping with a test 98% of the time instead of 68%.
 
-**🎯 Use it to:** Build a landing page that does not look AI-generated.
-
-**📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/Nutlope/hallmark/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/Nutlope/hallmark for me`
-- ⌨️ One line: `npx skills add nutlope/hallmark -g`
-
-### 🧩 gstack
-
-![gstack](assets/cards/new.svg)
-
-**⭐ Stars:** ~143k · **🔗 Link:** [garrytan/gstack](https://github.com/garrytan/gstack) · **🏷️ Category:** Dev & Skills
-
-**🧩 What it is:** A small engineering team inside the agent: a partner that pushes back on the idea, a reviewer that reads the diff for blocking bugs, a guard that stops destructive commands, and a PR that carries its own evidence. Its README publishes the eval numbers.
-
-**🎯 Use it to:** Ship agent-written code without finding out in production.
+**🎯 Use it to:** Stop paying for 300 lines when 20 would do.
 
 **📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/garrytan/gstack/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/garrytan/gstack for me`
-- ⌨️ One line: `git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup`
+- 🖱️ Download: [ZIP](https://github.com/DietrichGebert/ponytail/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/DietrichGebert/ponytail for me`
+- ⌨️ One line: `/plugin marketplace add DietrichGebert/ponytail`
+
+### 🧩 UI UX Pro Max
+
+![UI UX Pro Max](assets/cards/new.svg)
+
+**⭐ Stars:** ~162k · **🔗 Link:** [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A design skill carrying a large body of UI and UX guidance - layout, type, color, component patterns - applied across web and app screens instead of inventing a look per page.
+
+**🎯 Use it to:** Get a professional UI out of the agent without a designer in the loop.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/nextlevelbuilder/ui-ux-pro-max-skill for me`
+- ⌨️ One line: `npx ui-ux-pro-max-cli init --ai claude`
+
+### 🧩 Agent Skills (addyosmani)
+
+![Agent Skills (addyosmani)](assets/cards/new.svg)
+
+**⭐ Stars:** ~124k · **🔗 Link:** [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** Twenty-six engineering skills from Addy Osmani covering the whole path of a change - refine the idea, write the spec, plan, build, test, review, ship - each installable on its own.
+
+**🎯 Use it to:** Give the agent senior-engineer habits at every stage, not just at code time.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/addyosmani/agent-skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/addyosmani/agent-skills for me`
+- ⌨️ One line: `npx skills add addyosmani/agent-skills`
 
 <!-- NEW-FINDS-END -->
 
@@ -159,7 +174,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![claude-seo](assets/cards/claude-seo.svg)
 
-**⭐ Stars:** ~35.3k · **🔗 Link:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~35.4k · **🔗 Link:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** An SEO skill with many sub-skills for technical checks, schema, local and international SEO, and reports.
 
@@ -219,7 +234,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Claude Code Skills & Plugins (alirezarezvani)](assets/cards/new.svg)
 
-**⭐ Stars:** ~31.1k · **🔗 Link:** [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~31.2k · **🔗 Link:** [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** Hundreds of skills across engineering, product, marketing and finance, with an install route for Claude Code and a dozen other agents.
 
@@ -249,7 +264,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Humanizer](assets/cards/new.svg)
 
-**⭐ Stars:** ~78.4k · **🔗 Link:** [blader/humanizer](https://github.com/blader/humanizer) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~79.3k · **🔗 Link:** [blader/humanizer](https://github.com/blader/humanizer) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** A skill built on Wikipedia's guide to spotting AI writing. It rewrites the tells, like the "not just X but Y" line and the staged run-up, so text reads like a person wrote it without changing what it says.
 
@@ -326,7 +341,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![SkillSpector](assets/cards/new.svg)
 
-**⭐ Stars:** ~29.3k · **🔗 Link:** [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~29.4k · **🔗 Link:** [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A security scanner from NVIDIA that checks agent skills for prompt injection, data theft and risky supply-chain patterns before you install them.
 
@@ -341,7 +356,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Agentic Awesome Skills](assets/cards/new.svg)
 
-**⭐ Stars:** ~51.2k · **🔗 Link:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~51.3k · **🔗 Link:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A large library of 3,000+ ready-made SKILL.md playbooks for Claude Code, Codex, Cursor and Gemini CLI, with a searchable catalog.
 
@@ -446,7 +461,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Remotion Create](assets/cards/new.svg)
 
-**⭐ Stars:** ~9k · **🔗 Link:** [remotion-dev/skills/skills/remotion-create](https://github.com/remotion-dev/skills/tree/main/skills/remotion-create) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~9.1k · **🔗 Link:** [remotion-dev/skills/skills/remotion-create](https://github.com/remotion-dev/skills/tree/main/skills/remotion-create) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A skill from the Remotion team that starts a new video project in React, for example a promo clip, using code instead of an editor.
 
@@ -476,7 +491,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![awesome-design-md](assets/cards/new.svg)
 
-**⭐ Stars:** ~138k · **🔗 Link:** [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~139k · **🔗 Link:** [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A library of plain DESIGN.md files that describe the look of well-known sites. You drop one into your project and the agent builds matching screens.
 
@@ -521,7 +536,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Understand Anything](assets/cards/new.svg)
 
-**⭐ Stars:** ~95.9k · **🔗 Link:** [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~96.2k · **🔗 Link:** [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A plugin that reads a whole codebase and turns it into an interactive knowledge graph you can click through, search and ask questions about.
 
@@ -536,7 +551,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Obsidian Skills](assets/cards/new.svg)
 
-**⭐ Stars:** ~57.7k · **🔗 Link:** [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~58k · **🔗 Link:** [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** Official skills from the Obsidian team that teach an agent to work with Obsidian notes and open formats like Markdown, Bases and JSON Canvas.
 
@@ -566,7 +581,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Chrome DevTools MCP](assets/cards/new.svg)
 
-**⭐ Stars:** ~63.1k · **🔗 Link:** [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~63.3k · **🔗 Link:** [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** From the Chrome team: an MCP server that lets your coding agent drive and inspect a real Chrome window, so it can read console errors, watch network calls and measure page speed.
 
@@ -596,7 +611,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Huashu Design](assets/cards/new.svg)
 
-**⭐ Stars:** ~32k · **🔗 Link:** [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~32.1k · **🔗 Link:** [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A design skill that turns one prompt into something you can ship: a web or app prototype, App Store screenshots, an editable deck, an infographic or a short animation, using your logo and colors if you hand them over.
 
@@ -611,7 +626,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Archify](assets/cards/new.svg)
 
-**⭐ Stars:** ~106k · **🔗 Link:** [tt-a1i/archify](https://github.com/tt-a1i/archify) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~108k · **🔗 Link:** [tt-a1i/archify](https://github.com/tt-a1i/archify) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** Turns an idea, a plan or a whole codebase into an interactive HTML diagram, a one-page answer or a short story video you can send to someone.
 
@@ -626,7 +641,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![i-have-adhd](assets/cards/new.svg)
 
-**⭐ Stars:** ~65.6k · **🔗 Link:** [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~66k · **🔗 Link:** [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A small skill that trains the agent to lead with the answer and drop the filler, for people who do not want to hunt for the point.
 
@@ -641,7 +656,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![baoyu-skills](assets/cards/new.svg)
 
-**⭐ Stars:** ~28.3k · **🔗 Link:** [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~28.4k · **🔗 Link:** [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) · **🏷️ Category:** Dev & Skills
 
 **🧩 What it is:** A set of 20+ small everyday skills for Claude Code and Codex from one builder, designed to be installed one at a time rather than all at once.
 
@@ -666,6 +681,36 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 🖱️ Download: [ZIP](https://github.com/heygen-com/hyperframes/archive/HEAD.zip)
 - 💬 Ask Claude: `Install the skill from https://github.com/heygen-com/hyperframes for me`
 - ⌨️ One line: `npx skills add heygen-com/hyperframes`
+
+### 🛠️ Hallmark
+
+![Hallmark](assets/cards/new.svg)
+
+**⭐ Stars:** ~69.3k · **🔗 Link:** [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A design skill from Together AI that picks one of fifty material themes, builds the page around the action the visitor came to do, then checks the result in a real browser against contrast, focus and phone-layout rules.
+
+**🎯 Use it to:** Build a landing page that does not look AI-generated.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/Nutlope/hallmark/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/Nutlope/hallmark for me`
+- ⌨️ One line: `npx skills add nutlope/hallmark -g`
+
+### 🛠️ gstack
+
+![gstack](assets/cards/new.svg)
+
+**⭐ Stars:** ~143k · **🔗 Link:** [garrytan/gstack](https://github.com/garrytan/gstack) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A small engineering team inside the agent: a partner that pushes back on the idea, a reviewer that reads the diff for blocking bugs, a guard that stops destructive commands, and a PR that carries its own evidence. Its README publishes the eval numbers.
+
+**🎯 Use it to:** Ship agent-written code without finding out in production.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/garrytan/gstack/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/garrytan/gstack for me`
+- ⌨️ One line: `git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup`
 
 ## 🎯 Leads & Sales
 
@@ -735,7 +780,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Career Ops](assets/cards/new.svg)
 
-**⭐ Stars:** ~87.4k · **🔗 Link:** [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) · **🏷️ Category:** Leads & Sales
+**⭐ Stars:** ~87.9k · **🔗 Link:** [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) · **🏷️ Category:** Leads & Sales
 
 **🧩 What it is:** An open-source job search agent: it scans job boards, scores every posting 1-5 against your CV before you apply, then tailors an ATS-friendly CV and cover letter and tracks what you sent.
 
