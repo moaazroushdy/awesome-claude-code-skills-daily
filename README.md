@@ -1,18 +1,12 @@
-<div align="center">
-
-<img src="assets/hero.svg" alt="Awesome Claude Code Skills, updated daily" width="100%"/>
-
-<img src="assets/typing.svg" alt="rotating tagline" width="100%"/>
-
 **The best Claude Code skills and AI agent repos, picked by hand and refreshed every morning.**
 
 ![Updated daily](https://img.shields.io/badge/updated-daily%2010%3A00%20Cairo-ff6b6b?style=for-the-badge) ![Claude Code](https://img.shields.io/badge/Claude%20Code-skills-d97757?style=for-the-badge) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-38d9a9?style=for-the-badge)
 
 [🌐 Open the website](https://moaazroushdy.github.io/awesome-claude-code-skills-daily/) · [⭐ Star this repo](https://github.com/moaazroushdy/awesome-claude-code-skills-daily) · [💡 Suggest a repo](https://github.com/moaazroushdy/awesome-claude-code-skills-daily/issues)
 
-</div>
+ 
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+ 
 
 ## ✨ Why this list
 
@@ -46,7 +40,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 | 🎬 Turn long videos into shorts | [autoclip](#-autoclip) |
 | 📡 See what is trending now | [last30days-skill](#-last30days-skill) |
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+ 
 
 ## 📌 Pinned
 
@@ -65,60 +59,42 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 💬 Ask Claude: `Install the skill from https://github.com/pbakaus/impeccable for me`
 - ⌨️ One line: `npx impeccable install`
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+ 
 
 ## 🔥 Today's new finds
 
-<!-- NEW-FINDS-START -->
-**Last updated:** 2026-12-11
+ 
+**Last updated:** 2026-12-12
 
-### 🧩 ponytail
+### 🧩 Security Audit (Cloudflare)
 
-![ponytail](assets/cards/new.svg)
+![Security Audit (Cloudflare)](assets/cards/new.svg)
 
-**⭐ Stars:** ~209k · **🔗 Link:** [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~85.6k · **🔗 Link:** [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · **🏷️ Category:** Dev & Skills
 
-**🧩 What it is:** A skill built around the laziest senior developer in the room: it deletes before it writes. The README publishes a benchmark on the same agent with and without it - 53% less code, 41% less time, and risky logic shipping with a test 98% of the time instead of 68%.
+**🧩 What it is:** Cloudflare's coding-agent skill that audits a whole codebase for security defects, then reviews each change in CI against that audit; a six-phase workflow runs isolated agents that reproduce findings in a sandbox. The README publishes what a run costs - a medium repo takes 1-2.5 hours and $17-51 at medium effort - and says findings are strong leads, not proof.
 
-**🎯 Use it to:** Stop paying for 300 lines when 20 would do.
-
-**📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/DietrichGebert/ponytail/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/DietrichGebert/ponytail for me`
-- ⌨️ One line: `/plugin marketplace add DietrichGebert/ponytail`
-
-### 🧩 UI UX Pro Max
-
-![UI UX Pro Max](assets/cards/new.svg)
-
-**⭐ Stars:** ~162k · **🔗 Link:** [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · **🏷️ Category:** Dev & Skills
-
-**🧩 What it is:** A design skill carrying a large body of UI and UX guidance - layout, type, color, component patterns - applied across web and app screens instead of inventing a look per page.
-
-**🎯 Use it to:** Get a professional UI out of the agent without a designer in the loop.
+**🎯 Use it to:** Get a security pass over code before it ships, with the cost known before it starts.
 
 **📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/nextlevelbuilder/ui-ux-pro-max-skill for me`
-- ⌨️ One line: `npx ui-ux-pro-max-cli init --ai claude`
+- 🖱️ Download: [ZIP](https://github.com/cloudflare/security-audit-skill/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/cloudflare/security-audit-skill for me`
+- ⌨️ One line: `git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill` then copy its skill folder into `~/.claude/skills/`
 
-### 🧩 Agent Skills (addyosmani)
+### 🧩 Context Mode
 
-![Agent Skills (addyosmani)](assets/cards/new.svg)
+![Context Mode](assets/cards/new.svg)
 
-**⭐ Stars:** ~124k · **🔗 Link:** [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~37.2k · **🔗 Link:** [mksglu/context-mode](https://github.com/mksglu/context-mode) · **🏷️ Category:** Dev & Skills
 
-**🧩 What it is:** Twenty-six engineering skills from Addy Osmani covering the whole path of a change - refine the idea, write the spec, plan, build, test, review, ship - each installable on its own.
+**🧩 What it is:** A local plugin for coding agents that runs tool calls in a sandbox and keeps the full output in a SQLite index on your machine, handing the agent back only the part it asks for. Its README publishes a before-and-after table - a 300-commit git log drops from 164 KB to 268 B - and the plugin runs with zero telemetry.
 
-**🎯 Use it to:** Give the agent senior-engineer habits at every stage, not just at code time.
+**🎯 Use it to:** Keep long sessions from drowning in command output.
 
 **📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/addyosmani/agent-skills/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/addyosmani/agent-skills for me`
-- ⌨️ One line: `npx skills add addyosmani/agent-skills`
-
-<!-- NEW-FINDS-END -->
-
+- 🖱️ Download: [ZIP](https://github.com/mksglu/context-mode/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the plugin from https://github.com/mksglu/context-mode for me`
+- ⌨️ One line: `claude plugin marketplace add mksglu/context-mode && claude plugin install context-mode@context-mode`
 
 ## 📣 Ads
 
@@ -136,7 +112,6 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 🖱️ Download: [ZIP](https://github.com/AgriciDaniel/claude-ads/archive/HEAD.zip)
 - 💬 Ask Claude: `Install the skill from https://github.com/AgriciDaniel/claude-ads for me`
 - ⌨️ One line: `npx degit AgriciDaniel/claude-ads ~/.claude/skills/claude-ads`
-
 
 ## 📈 Marketing & Business
 
@@ -712,6 +687,51 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 💬 Ask Claude: `Install the skill from https://github.com/garrytan/gstack for me`
 - ⌨️ One line: `git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup`
 
+### 🛠️ ponytail
+
+![ponytail](assets/cards/new.svg)
+
+**⭐ Stars:** ~210k · **🔗 Link:** [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A skill built around the laziest senior developer in the room: it deletes before it writes. The README publishes a benchmark on the same agent with and without it - 53% less code, 41% less time, and risky logic shipping with a test 98% of the time instead of 68%.
+
+**🎯 Use it to:** Stop paying for 300 lines when 20 would do.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/DietrichGebert/ponytail/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/DietrichGebert/ponytail for me`
+- ⌨️ One line: `/plugin marketplace add DietrichGebert/ponytail`
+
+### 🛠️ UI UX Pro Max
+
+![UI UX Pro Max](assets/cards/new.svg)
+
+**⭐ Stars:** ~162k · **🔗 Link:** [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A design skill carrying a large body of UI and UX guidance - layout, type, color, component patterns - applied across web and app screens instead of inventing a look per page.
+
+**🎯 Use it to:** Get a professional UI out of the agent without a designer in the loop.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/nextlevelbuilder/ui-ux-pro-max-skill for me`
+- ⌨️ One line: `npx ui-ux-pro-max-cli init --ai claude`
+
+### 🛠️ Agent Skills (addyosmani)
+
+![Agent Skills (addyosmani)](assets/cards/new.svg)
+
+**⭐ Stars:** ~124k · **🔗 Link:** [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** Twenty-six engineering skills from Addy Osmani covering the whole path of a change - refine the idea, write the spec, plan, build, test, review, ship - each installable on its own.
+
+**🎯 Use it to:** Give the agent senior-engineer habits at every stage, not just at code time.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/addyosmani/agent-skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/addyosmani/agent-skills for me`
+- ⌨️ One line: `npx skills add addyosmani/agent-skills`
+
 ## 🎯 Leads & Sales
 
 ### 🎯 google-maps-scraper
@@ -774,7 +794,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 💬 Ask Claude: `Install the skill from https://github.com/zhouxiaoka/autoclip for me`
 - ⌨️ One line: `git clone https://github.com/zhouxiaoka/autoclip && cd autoclip`
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+ 
 
 ### 🎯 Career Ops
 
@@ -806,8 +826,6 @@ Not every repo is tested here. Read the code and the permissions a skill asks fo
 
 Open an issue with the link and one line on why it is good.
 
-<div align="center">
+ 
 
 **If this saved you time, ⭐ star it and 🍴 fork it.**
-
-</div>
