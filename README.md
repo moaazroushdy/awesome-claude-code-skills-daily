@@ -64,37 +64,39 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 ## 🔥 Today's new finds
 
  
-**Last updated:** 2026-12-12
+**Last updated:** 2026-12-13
 
-### 🧩 Security Audit (Cloudflare)
+### 🧩 REM (Reverse Engineer Marketing)
 
-![Security Audit (Cloudflare)](assets/cards/new.svg)
+![REM (Reverse Engineer Marketing)](assets/cards/new.svg)
 
-**⭐ Stars:** ~85.6k · **🔗 Link:** [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~1.6k · **🔗 Link:** [dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing) · **🏷️ Category:** Marketing & Business
+**📄 Licence:** MIT
 
-**🧩 What it is:** Cloudflare's coding-agent skill that audits a whole codebase for security defects, then reviews each change in CI against that audit; a six-phase workflow runs isolated agents that reproduce findings in a sandbox. The README publishes what a run costs - a medium repo takes 1-2.5 hours and $17-51 at medium effort - and says findings are strong leads, not proof.
+**🧩 What it is:** Paste a competitor's link and it collects the public evidence of how that company gets customers - which ads have run for months, tracking pixels, SEO page templates, organic social, the funnel - then writes the playbook, citing the source for every claim and listing what it could not see. Runs as a CLI, an MCP server or a local web app on your own Claude Code or Codex plan.
 
-**🎯 Use it to:** Get a security pass over code before it ships, with the cost known before it starts.
-
-**📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/cloudflare/security-audit-skill/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skill from https://github.com/cloudflare/security-audit-skill for me`
-- ⌨️ One line: `git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill` then copy its skill folder into `~/.claude/skills/`
-
-### 🧩 Context Mode
-
-![Context Mode](assets/cards/new.svg)
-
-**⭐ Stars:** ~37.2k · **🔗 Link:** [mksglu/context-mode](https://github.com/mksglu/context-mode) · **🏷️ Category:** Dev & Skills
-
-**🧩 What it is:** A local plugin for coding agents that runs tool calls in a sandbox and keeps the full output in a SQLite index on your machine, handing the agent back only the part it asks for. Its README publishes a before-and-after table - a 300-commit git log drops from 164 KB to 268 B - and the plugin runs with zero telemetry.
-
-**🎯 Use it to:** Keep long sessions from drowning in command output.
+**🎯 Use it to:** See what is already working for a competitor before writing a single ad.
 
 **📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/mksglu/context-mode/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the plugin from https://github.com/mksglu/context-mode for me`
-- ⌨️ One line: `claude plugin marketplace add mksglu/context-mode && claude plugin install context-mode@context-mode`
+- 🖱️ Download: [ZIP](https://github.com/dansugc/reverse-engineer-marketing/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the tool from https://github.com/dansugc/reverse-engineer-marketing for me`
+- ⌨️ One line: `npx reverse-engineer-marketing <url>`
+
+### 🧩 smolmaxxing
+
+![smolmaxxing](assets/cards/new.svg)
+
+**⭐ Stars:** ~1.3k · **🔗 Link:** [hyperionaidev/smolmaxxing](https://github.com/hyperionaidev/smolmaxxing) · **🏷️ Category:** Dev & Skills
+**📄 Licence:** MIT
+
+**🧩 What it is:** A patched llama.cpp that finds the biggest model each small device can really run - TV boxes, old phones, iPads, Kindles - and pushes it further with custom kernels, pruned vocabularies and experts paged from flash. Every speed in the README was measured on the device: a 16B model at 5.1 tok/s on a 1 GB TV box, an 80B model on a phone.
+
+**🎯 Use it to:** Put a real model on hardware you already own instead of renting a GPU.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/hyperionaidev/smolmaxxing/archive/HEAD.zip)
+- 💬 Ask Claude: `Read https://github.com/hyperionaidev/smolmaxxing and set it up on my <device>`
+- ⌨️ One line: `git clone https://github.com/hyperionaidev/smolmaxxing` then follow the doc for your device under docs/
 
 ## 📣 Ads
 
@@ -119,7 +121,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![marketingskills](assets/cards/marketingskills.svg)
 
-**⭐ Stars:** ~65.2k · **🔗 Link:** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~66k · **🔗 Link:** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** A big pack of marketing skills: conversion work, copywriting, SEO, analytics and growth engineering.
 
@@ -179,7 +181,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Copywriting](assets/cards/new.svg)
 
-**⭐ Stars:** ~65.2k · **🔗 Link:** [coreyhaines31/marketingskills/skills/copywriting](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~66k · **🔗 Link:** [coreyhaines31/marketingskills/skills/copywriting](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** A skill for writing or rewriting page copy (homepage, landing, pricing) and choosing which headline and promise to lead with. Stars are for the whole marketingskills repo.
 
@@ -194,7 +196,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Conversion Rate Optimization (CRO)](assets/cards/new.svg)
 
-**⭐ Stars:** ~65.2k · **🔗 Link:** [coreyhaines31/marketingskills/skills/cro](https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~66k · **🔗 Link:** [coreyhaines31/marketingskills/skills/cro](https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro) · **🏷️ Category:** Marketing & Business
 
 **🧩 What it is:** A skill that reviews a page or form and tells you what to change first to get more sign-ups or sales. Stars are for the whole marketingskills repo.
 
@@ -731,6 +733,36 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 - 🖱️ Download: [ZIP](https://github.com/addyosmani/agent-skills/archive/HEAD.zip)
 - 💬 Ask Claude: `Install the skill from https://github.com/addyosmani/agent-skills for me`
 - ⌨️ One line: `npx skills add addyosmani/agent-skills`
+
+### 🛠️ Security Audit (Cloudflare)
+
+![Security Audit (Cloudflare)](assets/cards/new.svg)
+
+**⭐ Stars:** ~85.6k · **🔗 Link:** [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** Cloudflare's coding-agent skill that audits a whole codebase for security defects, then reviews each change in CI against that audit; a six-phase workflow runs isolated agents that reproduce findings in a sandbox. The README publishes what a run costs - a medium repo takes 1-2.5 hours and $17-51 at medium effort - and says findings are strong leads, not proof.
+
+**🎯 Use it to:** Get a security pass over code before it ships, with the cost known before it starts.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/cloudflare/security-audit-skill/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the skill from https://github.com/cloudflare/security-audit-skill for me`
+- ⌨️ One line: `git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill` then copy its skill folder into `~/.claude/skills/`
+
+### 🛠️ Context Mode
+
+![Context Mode](assets/cards/new.svg)
+
+**⭐ Stars:** ~37.2k · **🔗 Link:** [mksglu/context-mode](https://github.com/mksglu/context-mode) · **🏷️ Category:** Dev & Skills
+
+**🧩 What it is:** A local plugin for coding agents that runs tool calls in a sandbox and keeps the full output in a SQLite index on your machine, handing the agent back only the part it asks for. Its README publishes a before-and-after table - a 300-commit git log drops from 164 KB to 268 B - and the plugin runs with zero telemetry.
+
+**🎯 Use it to:** Keep long sessions from drowning in command output.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/mksglu/context-mode/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the plugin from https://github.com/mksglu/context-mode for me`
+- ⌨️ One line: `claude plugin marketplace add mksglu/context-mode && claude plugin install context-mode@context-mode`
 
 ## 🎯 Leads & Sales
 
