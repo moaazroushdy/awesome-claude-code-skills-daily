@@ -71,10 +71,9 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 ![Claude Remotion Skill](assets/cards/new.svg)
 
 **⭐ Stars:** ~1.9k · **🔗 Link:** [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) · **🏷️ Category:** Marketing & Business
-**🕒 Last push:** 2026-12-08
 **📄 Licence:** MIT
 
-**🧩 What it is:** A skill that teaches the agent to build motion graphics and edited video with Remotion, so the film is React code that renders to MP4 rather than a timeline someone has to reopen. Clone, npm install, and the agent writes the compositions.
+**🧩 What it is:** A skill that teaches the agent to build motion graphics and edited video with Remotion, so the film is React code that renders to MP4 rather than a timeline someone has to reopen. Clone, npm install, and the agent writes the compositions. Last push 2026-12-08.
 
 **🎯 Use it to:** Make a video that can be re-rendered with new numbers instead of re-edited.
 
