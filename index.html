@@ -29,7 +29,7 @@ input::placeholder{color:#9aa3c7}
 .item:hover{transform:translateY(-4px);box-shadow:0 16px 40px #0007}
 .item img{width:100%;display:block}
 .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
-.body h3{margin:0;font-size:19px}.meta{font-size:13px;color:var(--mut)}
+.body h3{margin:0;font-size:19px}.meta{font-size:13px;color:var(--mut)}.mrow{font-size:12.5px;color:#8f9ac0;margin-top:-2px}
 .body p{margin:0;font-size:15px}.body p b{color:#ffd8a8}
 .tabs{display:flex;gap:6px;margin-top:auto;padding-top:6px}
 .tab{flex:1;border:1px solid var(--line);background:#0e1429;color:var(--mut);padding:7px 4px;border-radius:10px;font-size:13px;cursor:pointer}
@@ -68,7 +68,7 @@ function parse(md){
     if(h[1]==='##'){section=h[2].replace(/^[^\w&]+/u,'').trim();return}
     const g=(re)=>{const x=b.match(re);return x?x[1].trim():''};
     const link=g(/Link:\*\*\s*\[[^\]]*\]\(([^)]+)\)/);if(!link)return;
-    out.push({name:h[2].replace(/^[^\w]+/u,'').trim(),cat:g(/Category:\*\*\s*([^\n]+)/)||section,img:g(/!\[[^\]]*\]\(([^)]+)\)/),stars:g(/Stars:\*\*\s*([^·\n]+)/),link,
+    out.push({name:h[2].replace(/^[^\w]+/u,'').trim(),cat:g(/Category:\*\*\s*([^\n]+)/)||section,img:g(/!\[[^\]]*\]\(([^)]+)\)/),stars:g(/Stars:\*\*\s*([^·\n]+)/),push:g(/Last push:\*\*\s*([^\n]+)/),link,
       what:g(/What it is:\*\*\s*([^\n]+)/),use:g(/Use it to:\*\*\s*([^\n]+)/),zip:g(/Download:\s*\[[^\]]*\]\(([^)]+)\)/),ask:g(/Ask Claude:\s*`([^`]+)`/),one:g(/One line:\s*`([^`]+)`/)});
   });return out;
 }
@@ -78,7 +78,7 @@ function render(){
   const g=document.getElementById('grid');
   if(!L.length){g.innerHTML='<div class="empty">Nothing matches. Try another word.</div>';return}
   g.innerHTML=L.map((r,i)=>`<article class="item" data-i="${ALL.indexOf(r)}"><img src="${esc(r.img)}" alt="${esc(r.name)}" loading="lazy">
-  <div class="body"><h3>${esc(r.name)}</h3><div class="meta">⭐ ${esc(r.stars)} · ${esc(r.cat)} · <a href="${esc(r.link)}">GitHub ↗</a></div>
+  <div class="body"><h3>${esc(r.name)}</h3><div class="meta">⭐ ${esc(r.stars)} · ${esc(r.cat)} · <a href="${esc(r.link)}">GitHub ↗</a></div>${(r.push||r.cat==='Owner updates')?'<div class="meta mrow">'+(r.push?'🕒 Last push '+esc(r.push):'')+(r.cat==='Owner updates'?(r.push?' · ':'')+'👤 Owner':'')+'</div>':''}
   <p>${esc(r.what)}</p><p><b>🎯 Use it to:</b> ${esc(r.use)}</p>
   <div class="tabs"><button class="tab on" data-t="zip">🖱️ Download</button><button class="tab" data-t="ask">💬 Ask Claude</button><button class="tab" data-t="one">⌨️ One line</button></div>
   <div class="pane"></div></div></article>`).join('');
