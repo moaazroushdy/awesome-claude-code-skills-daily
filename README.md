@@ -66,43 +66,12 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
  
 **Last updated:** 2026-12-21
 
-### 🧩 FireRed OpenStoryline
-
-![FireRed OpenStoryline](assets/cards/new.svg)
-
-**⭐ Stars:** ~3.8k · **🔗 Link:** [FireRedTeam/FireRed-OpenStoryline](https://github.com/FireRedTeam/FireRed-OpenStoryline) · **🏷️ Category:** Marketing & Business
-**📄 Licence:** Apache-2.0
-
-**🧩 What it is:** A video editing agent you talk to: it takes the cut you would otherwise do by hand and works it through conversation, with a hosted demo on Hugging Face you can try before installing anything. Installs as an agent skill, and the repo keeps both an install skill and a use skill so the setup is not guesswork.
-
-**🎯 Use it to:** Edit by describing the cut instead of dragging clips.
-
-**📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/FireRedTeam/FireRed-OpenStoryline/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skills from https://github.com/FireRedTeam/FireRed-OpenStoryline for me`
-- ⌨️ One line: `npx skills add FireRedTeam/FireRed-OpenStoryline --skill openstoryline-install`
-
-### 🧩 Resume Skills
-
-![Resume Skills](assets/cards/new.svg)
-
-**⭐ Stars:** ~3.7k · **🔗 Link:** [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) · **🏷️ Category:** Leads & Sales
-**📄 Licence:** MIT
-
-**🧩 What it is:** A set of job-search skills: an ATS optimiser, a bullet writer, interview prep and application strategy, each installed on its own so you only take the part you need. The README names every skill and the command that removes it again.
-
-**🎯 Use it to:** Rewrite a CV against one posting without a career coach.
-
-**📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/Paramchoudhary/ResumeSkills/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the skills from https://github.com/Paramchoudhary/ResumeSkills for me`
-- ⌨️ One line: `npx skills add Paramchoudhary/ResumeSkills -y`
-
 ### 🧩 Claude Remotion Skill
 
 ![Claude Remotion Skill](assets/cards/new.svg)
 
 **⭐ Stars:** ~1.9k · **🔗 Link:** [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) · **🏷️ Category:** Marketing & Business
+**🕒 Last push:** 2026-12-08
 **📄 Licence:** MIT
 
 **🧩 What it is:** A skill that teaches the agent to build motion graphics and edited video with Remotion, so the film is React code that renders to MP4 rather than a timeline someone has to reopen. Clone, npm install, and the agent writes the compositions.
