@@ -508,6 +508,54 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
  
 What he added to this repo himself. Not third-party finds, and not counted with them.
 
+### 👤 Hooks Mandatory
+
+![Hooks Mandatory](assets/cards/new.svg)
+
+**⭐ Stars:** his repo · **🔗 Link:** [skills/hook-taxonomy-mandatory](https://github.com/moaazroushdy/awesome-claude-code-skills-daily/tree/main/skills/hook-taxonomy-mandatory) · **🏷️ Category:** Owner updates
+**🕒 Last push:** 2026-12-20
+
+**🧩 What it is:** A 36-type hook taxonomy with a gate every script and render has to pass: declared hook types, the source scene, frame 0, the first line and sound, the open question, the stakes and the payoff times. Its story law is to open at the most exciting scene, withhold the outcome, then return for the payoff.
+
+**🎯 Use it to:** Stop a film starting with a greeting, a logo or a definition.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/moaazroushdy/awesome-claude-code-skills-daily/archive/HEAD.zip)
+- 💬 Ask Claude: `Read https://github.com/moaazroushdy/awesome-claude-code-skills-daily/blob/main/skills/hook-taxonomy-mandatory/SKILL.md and apply it`
+- ⌨️ One line: `skills/hook-taxonomy-mandatory/SKILL.md` in this repo
+
+### 👤 Incomplete-List Open Loop
+
+![Incomplete-List Open Loop](assets/cards/new.svg)
+
+**⭐ Stars:** his repo · **🔗 Link:** [skills/incomplete-list-open-loop](https://github.com/moaazroushdy/awesome-claude-code-skills-daily/tree/main/skills/incomplete-list-open-loop) · **🏷️ Category:** Owner updates
+**🕒 Last push:** 2026-12-19
+
+**🧩 What it is:** A retention pattern as a skill: an open loop built from an incomplete list, written so the agent can apply it to a script and know when the loop is closed rather than left hanging.
+
+**🎯 Use it to:** Hold a viewer to the end without faking a cliffhanger.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/moaazroushdy/awesome-claude-code-skills-daily/archive/HEAD.zip)
+- 💬 Ask Claude: `Read https://github.com/moaazroushdy/awesome-claude-code-skills-daily/blob/main/skills/incomplete-list-open-loop/SKILL.md and apply it`
+- ⌨️ One line: `skills/incomplete-list-open-loop/SKILL.md` in this repo
+
+### 👤 Bounded Hill Climbing
+
+![Bounded Hill Climbing](assets/cards/new.svg)
+
+**⭐ Stars:** his repo · **🔗 Link:** [skills/bounded-hill-climbing](https://github.com/moaazroushdy/awesome-claude-code-skills-daily/tree/main/skills/bounded-hill-climbing) · **🏷️ Category:** Owner updates
+**🕒 Last push:** 2026-12-19
+
+**🧩 What it is:** A tournament method with hard stops: variants compete, a beam keeps the best, evaluator disagreement and marginal gain end the climb, and every round is written to a ledger so a change can be defended later.
+
+**🎯 Use it to:** Improve a title, an order or a fill without drifting into endless tweaking.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/moaazroushdy/awesome-claude-code-skills-daily/archive/HEAD.zip)
+- 💬 Ask Claude: `Read https://github.com/moaazroushdy/awesome-claude-code-skills-daily/blob/main/skills/bounded-hill-climbing/SKILL.md and apply it`
+- ⌨️ One line: `skills/bounded-hill-climbing/SKILL.md` in this repo
+
 ## 🛠️ Dev & Skills
 
 ### 🛠️ anthropics/skills
