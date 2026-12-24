@@ -1272,6 +1272,23 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 - 💬 Ask Claude: `Install the agents from https://github.com/morluto/rea for me`
 - ⌨️ One line: `npx rea-agents setup`
 
+### 🛠️ Reverse API Engineer
+
+![Reverse API Engineer](assets/cards/new.svg)
+
+**⭐ Stars:** ~9.5k · **🔗 Link:** [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) · **🏷️ Category:** Dev & Skills
+**🕒 Last push:** 2026-12-24
+**📄 Licence:** MIT
+
+**🧩 What it is:** Captures a website's browser network traffic and turns it into a typed API client in Python, JavaScript, TypeScript and other languages. Works with Claude Code, Codex, Cursor and OpenCode.
+
+**🎯 Use it to:** Study a site's public workflow and prototype repeatable data collection or integrations for marketing, SEO and lead research.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/kalil0321/reverse-api-engineer/archive/HEAD.zip)
+- 💬 Ask Claude: `Install Reverse API Engineer from https://github.com/kalil0321/reverse-api-engineer for me`
+- ⌨️ One line: `uv tool install reverse-api-engineer`
+
 ### 🛠️ Graphify
 
 ![Graphify](assets/cards/new.svg)
