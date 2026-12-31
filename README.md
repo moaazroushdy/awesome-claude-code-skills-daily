@@ -48,7 +48,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Impeccable](assets/cards/new.svg)
 
-**⭐ Stars:** ~133k · **🔗 Link:** [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~134k · **🔗 Link:** [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-21
 
 **🧩 What it is:** A design vocabulary for coding agents: it installs a set of skills plus a detect command that scans a folder or a live URL and points at the slop. The README shows the same brief built with and without it.
@@ -65,41 +65,41 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 ## 🔥 Today's new finds
 
  
-**Last updated:** 2026-12-30
+**Last updated:** 2026-12-31
 
-### 🧩 Ghost Editor
+### 🧩 varg Video Skills
 
-![Ghost Editor](assets/cards/new.svg)
+![varg Video Skills](assets/cards/new.svg)
 
-**⭐ Stars:** ~1.7k · **🔗 Link:** [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor) · **🏷️ Category:** Marketing & Business
-**🕒 Last push:** 2026-12-29
+**⭐ Stars:** ~153 · **🔗 Link:** [vargHQ/skills](https://github.com/vargHQ/skills) · **🏷️ Category:** Marketing & Business
+**🕒 Last push:** 2026-12-30
 **📄 Licence:** MIT
 
-**🧩 What it is:** A video skill for turning one raw talking-head phone recording into a finished vertical reel: it picks the takes, cuts the stumbles, applies effects from the 21 styles in the repo and renders 1080x1920 on your Mac. The README shows a batch of 21 reels in under four hours. Publishing to Instagram, TikTok or Shorts is an optional partner add-on; the editing works without it.
+**🧩 What it is:** A set of 91 open-source skills that take one request, like a UGC ad for a product, and return a finished MP4: UGC ads, product videos, music videos, consistent characters, talking avatars, captions and motion graphics. Installed as a whole marketplace or one skill at a time, so you can take just the caption or character piece.
 
-**🎯 Use it to:** Get from an unedited recording to a publishable reel without sitting in an editor.
+**🎯 Use it to:** Get a finished vertical video out of a single sentence when you need something in a specific ad or explainer shape.
 
 **📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/kurbaitaev/ghost-editor/archive/HEAD.zip)
-- 💬 Ask Claude: `Add the marketplace from https://github.com/kurbaitaev/ghost-editor and install ghost-editor`
-- ⌨️ One line: `/plugin marketplace add kurbaitaev/ghost-editor` then `/plugin install ghost-editor@ghost-editor`
+- 🖱️ Download: [ZIP](https://github.com/vargHQ/skills/archive/HEAD.zip)
+- 💬 Ask Claude: `Add the marketplace from https://github.com/vargHQ/skills and install the video skills I pick`
+- ⌨️ One line: `npx skills add vargHQ/skills`
 
-### 🧩 Job Agent
+### 🧩 Paper Reel
 
-![Job Agent](assets/cards/new.svg)
+![Paper Reel](assets/cards/new.svg)
 
-**⭐ Stars:** ~211 · **🔗 Link:** [kevin-2023-code/job-agent](https://github.com/kevin-2023-code/job-agent) · **🏷️ Category:** Marketing & Business
-**🕒 Last push:** 2026-12-24
+**⭐ Stars:** ~180 · **🔗 Link:** [haiderfarooq3/paper-reel](https://github.com/haiderfarooq3/paper-reel) · **🏷️ Category:** Marketing & Business
+**🕒 Last push:** 2026-12-27
 **📄 Licence:** MIT
 
-**🧩 What it is:** Job-search skills that install into whichever agent you already use: it finds roles, checks each posting is still open, scores them against your goals, tailors the resume without adding anything, then applies the way you set it, either submitting or stopping at the Submit button. It keeps a tracker and can run the whole loop daily on your own machine.
+**🧩 What it is:** A skill that makes faceless 9:16 explainer reels in a cut-paper style: flat textured shapes, a box mascot in a different hat each scene, a headline sign, rubber stamps, counters and captions that pop in one after another. It renders through Playwright, so the style is code you can change rather than a template you fight.
 
-**🎯 Use it to:** Put the searching and form-filling part of a job hunt on a schedule while you keep the decision.
+**🎯 Use it to:** Give an explainer or a listicle a look that is not the usual stock-footage Short.
 
 **📥 Install**
-- 🖱️ Download: [ZIP](https://github.com/kevin-2023-code/job-agent/archive/HEAD.zip)
-- 💬 Ask Claude: `Install the job-agent skills from https://github.com/kevin-2023-code/job-agent for me`
-- ⌨️ One line: `npx -y github:kevin-2023-code/job-agent install`
+- 🖱️ Download: [ZIP](https://github.com/haiderfarooq3/paper-reel/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the paper-reel skill from https://github.com/haiderfarooq3/paper-reel into ~/.claude/skills and set up its dependencies`
+- ⌨️ One line: `git clone https://github.com/haiderfarooq3/paper-reel "$HOME/.claude/skills/paper-reel" && cd "$HOME/.claude/skills/paper-reel" && npm install && npx playwright install chromium`
 ## 📣 Ads
 
 ### 📣 claude-ads
@@ -124,7 +124,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![marketingskills](assets/cards/marketingskills.svg)
 
-**⭐ Stars:** ~69.5k · **🔗 Link:** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~70.1k · **🔗 Link:** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · **🏷️ Category:** Marketing & Business
 **🕒 Last push:** 2026-12-17
 
 **🧩 What it is:** A big pack of marketing skills: conversion work, copywriting, SEO, analytics and growth engineering.
@@ -156,7 +156,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![claude-seo](assets/cards/claude-seo.svg)
 
-**⭐ Stars:** ~37.3k · **🔗 Link:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~37.4k · **🔗 Link:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) · **🏷️ Category:** Marketing & Business
 **🕒 Last push:** 2026-12-16
 
 **🧩 What it is:** An SEO skill with many sub-skills for technical checks, schema, local and international SEO, and reports.
@@ -236,7 +236,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Distilly](assets/cards/new.svg)
 
-**⭐ Stars:** ~27.5k · **🔗 Link:** [titanwings/distilly](https://github.com/titanwings/distilly) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~27.6k · **🔗 Link:** [titanwings/distilly](https://github.com/titanwings/distilly) · **🏷️ Category:** Marketing & Business
 **🕒 Last push:** 2026-10-13
 
 **🧩 What it is:** Turns a person’s messages, documents or interviews into a reusable profile, so an agent can write and decide the way that person does.
@@ -252,7 +252,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Humanizer](assets/cards/new.svg)
 
-**⭐ Stars:** ~85.8k · **🔗 Link:** [blader/humanizer](https://github.com/blader/humanizer) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~86.1k · **🔗 Link:** [blader/humanizer](https://github.com/blader/humanizer) · **🏷️ Category:** Marketing & Business
 **🕒 Last push:** 2026-12-19
 
 **🧩 What it is:** A skill built on Wikipedia's guide to spotting AI writing. It rewrites the tells, like the "not just X but Y" line and the staged run-up, so text reads like a person wrote it without changing what it says.
@@ -268,7 +268,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![REM (Reverse Engineer Marketing)](assets/cards/new.svg)
 
-**⭐ Stars:** ~1.7k · **🔗 Link:** [dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~1.8k · **🔗 Link:** [dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing) · **🏷️ Category:** Marketing & Business
 **🕒 Last push:** 2026-12-14
 **📄 Licence:** MIT
 
@@ -285,7 +285,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Stickman Video Director](assets/cards/new.svg)
 
-**⭐ Stars:** ~15.5k · **🔗 Link:** [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~15.7k · **🔗 Link:** [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) · **🏷️ Category:** Marketing & Business
 **🕒 Last push:** 2026-12-21
 **📄 Licence:** MIT
 
@@ -353,7 +353,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![LinkedIn Skills](assets/cards/new.svg)
 
-**⭐ Stars:** ~9.4k · **🔗 Link:** [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~9.6k · **🔗 Link:** [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) · **🏷️ Category:** Marketing & Business
 **🕒 Last push:** 2026-12-15
 **📄 Licence:** MIT
 
@@ -370,7 +370,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![YouTube Agent Skill](assets/cards/new.svg)
 
-**⭐ Stars:** ~12.5k · **🔗 Link:** [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~12.6k · **🔗 Link:** [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) · **🏷️ Category:** Marketing & Business
 **🕒 Last push:** 2026-09-16
 **📄 Licence:** MIT
 
@@ -404,7 +404,7 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 
 ![Cinetic](assets/cards/new.svg)
 
-**⭐ Stars:** ~15.9k · **🔗 Link:** [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) · **🏷️ Category:** Marketing & Business
+**⭐ Stars:** ~16.5k · **🔗 Link:** [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) · **🏷️ Category:** Marketing & Business
 **🕒 Last push:** 2026-12-19
 **📄 Licence:** MIT
 
@@ -550,6 +550,40 @@ Think of a skill as a **recipe card for Claude**. It is a folder with instructio
 **📥 Install**
 - 🖱️ Download: [skills ZIP](https://github.com/pqthangv/AutoInternshipClaude/releases/latest/download/internship-application.zip) (plus the tracker ZIP on the releases page)
 - 💬 Ask Claude: `Upload the two skills ZIPs from https://github.com/pqthangv/AutoInternshipClaude/releases and set up my job-search folder`
+
+### 🧩 Ghost Editor
+
+![Ghost Editor](assets/cards/new.svg)
+
+**⭐ Stars:** ~1.8k · **🔗 Link:** [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor) · **🏷️ Category:** Marketing & Business
+**🕒 Last push:** 2026-12-29
+**📄 Licence:** MIT
+
+**🧩 What it is:** A video skill for turning one raw talking-head phone recording into a finished vertical reel: it picks the takes, cuts the stumbles, applies effects from the 21 styles in the repo and renders 1080x1920 on your Mac. The README shows a batch of 21 reels in under four hours. Publishing to Instagram, TikTok or Shorts is an optional partner add-on; the editing works without it.
+
+**🎯 Use it to:** Get from an unedited recording to a publishable reel without sitting in an editor.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/kurbaitaev/ghost-editor/archive/HEAD.zip)
+- 💬 Ask Claude: `Add the marketplace from https://github.com/kurbaitaev/ghost-editor and install ghost-editor`
+- ⌨️ One line: `/plugin marketplace add kurbaitaev/ghost-editor` then `/plugin install ghost-editor@ghost-editor`
+
+### 🧩 Job Agent
+
+![Job Agent](assets/cards/new.svg)
+
+**⭐ Stars:** ~211 · **🔗 Link:** [kevin-2023-code/job-agent](https://github.com/kevin-2023-code/job-agent) · **🏷️ Category:** Marketing & Business
+**🕒 Last push:** 2026-12-24
+**📄 Licence:** MIT
+
+**🧩 What it is:** Job-search skills that install into whichever agent you already use: it finds roles, checks each posting is still open, scores them against your goals, tailors the resume without adding anything, then applies the way you set it, either submitting or stopping at the Submit button. It keeps a tracker and can run the whole loop daily on your own machine.
+
+**🎯 Use it to:** Put the searching and form-filling part of a job hunt on a schedule while you keep the decision.
+
+**📥 Install**
+- 🖱️ Download: [ZIP](https://github.com/kevin-2023-code/job-agent/archive/HEAD.zip)
+- 💬 Ask Claude: `Install the job-agent skills from https://github.com/kevin-2023-code/job-agent for me`
+- ⌨️ One line: `npx -y github:kevin-2023-code/job-agent install`
 
 ## 👤 Owner updates
 
@@ -761,7 +795,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![last30days-skill](assets/cards/last30days-skill.svg)
 
-**⭐ Stars:** ~88.8k · **🔗 Link:** [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~89k · **🔗 Link:** [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-21
 
 **🧩 What it is:** Researches any topic across Reddit, X, YouTube, TikTok, Hacker News and more.
@@ -777,7 +811,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![caveman](assets/cards/new.svg)
 
-**⭐ Stars:** ~129k · **🔗 Link:** [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~130k · **🔗 Link:** [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-16
 
 **🧩 What it is:** A skill and local proxy that makes coding agents answer in fewer words and read less tool output, while the original text stays recoverable.
@@ -793,7 +827,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![SkillSpector](assets/cards/new.svg)
 
-**⭐ Stars:** ~31.2k · **🔗 Link:** [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~31.3k · **🔗 Link:** [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-18
 
 **🧩 What it is:** A security scanner from NVIDIA that checks agent skills for prompt injection, data theft and risky supply-chain patterns before you install them.
@@ -809,7 +843,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![Agentic Awesome Skills](assets/cards/new.svg)
 
-**⭐ Stars:** ~55.9k · **🔗 Link:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~56.1k · **🔗 Link:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-20
 
 **🧩 What it is:** A large library of 3,000+ ready-made SKILL.md playbooks for Claude Code, Codex, Cursor and Gemini CLI, with a searchable catalog.
@@ -985,7 +1019,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![Skills for Real Engineers (mattpocock)](assets/cards/new.svg)
 
-**⭐ Stars:** ~361k · **🔗 Link:** [mattpocock/skills](https://github.com/mattpocock/skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~363k · **🔗 Link:** [mattpocock/skills](https://github.com/mattpocock/skills) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-19
 
 **🧩 What it is:** A set of small, practical engineering skills from a well-known TypeScript teacher: how to plan a feature, review code and keep the work honest. Built to be adapted, not obeyed.
@@ -1001,7 +1035,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![Understand Anything](assets/cards/new.svg)
 
-**⭐ Stars:** ~98.3k · **🔗 Link:** [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~98.5k · **🔗 Link:** [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-21
 
 **🧩 What it is:** A plugin that reads a whole codebase and turns it into an interactive knowledge graph you can click through, search and ask questions about.
@@ -1113,7 +1147,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![i-have-adhd](assets/cards/new.svg)
 
-**⭐ Stars:** ~68.2k · **🔗 Link:** [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~68.3k · **🔗 Link:** [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-10
 
 **🧩 What it is:** A small skill that trains the agent to lead with the answer and drop the filler, for people who do not want to hunt for the point.
@@ -1129,7 +1163,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![baoyu-skills](assets/cards/new.svg)
 
-**⭐ Stars:** ~28.8k · **🔗 Link:** [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~28.9k · **🔗 Link:** [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-11-20
 
 **🧩 What it is:** A set of 20+ small everyday skills for Claude Code and Codex from one builder, designed to be installed one at a time rather than all at once.
@@ -1145,7 +1179,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![HyperFrames](assets/cards/new.svg)
 
-**⭐ Stars:** ~116k · **🔗 Link:** [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~117k · **🔗 Link:** [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-21
 
 **🧩 What it is:** HeyGen's open-source video editor: describe a clip or write HTML and CSS, then render a real MP4 you can still edit down to the frame. A browser Studio needs no install.
@@ -1161,7 +1195,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![Hallmark](assets/cards/new.svg)
 
-**⭐ Stars:** ~73.6k · **🔗 Link:** [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~73.8k · **🔗 Link:** [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-11-11
 
 **🧩 What it is:** A design skill from Together AI that picks one of fifty material themes, builds the page around the action the visitor came to do, then checks the result in a real browser against contrast, focus and phone-layout rules.
@@ -1177,7 +1211,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![gstack](assets/cards/new.svg)
 
-**⭐ Stars:** ~146k · **🔗 Link:** [garrytan/gstack](https://github.com/garrytan/gstack) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~147k · **🔗 Link:** [garrytan/gstack](https://github.com/garrytan/gstack) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-21
 
 **🧩 What it is:** A small engineering team inside the agent: a partner that pushes back on the idea, a reviewer that reads the diff for blocking bugs, a guard that stops destructive commands, and a PR that carries its own evidence. Its README publishes the eval numbers.
@@ -1193,7 +1227,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![ponytail](assets/cards/new.svg)
 
-**⭐ Stars:** ~222k · **🔗 Link:** [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~223k · **🔗 Link:** [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-14
 
 **🧩 What it is:** A skill built around the laziest senior developer in the room: it deletes before it writes. The README publishes a benchmark on the same agent with and without it - 53% less code, 41% less time, and risky logic shipping with a test 98% of the time instead of 68%.
@@ -1225,7 +1259,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![Agent Skills (addyosmani)](assets/cards/new.svg)
 
-**⭐ Stars:** ~127k · **🔗 Link:** [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~128k · **🔗 Link:** [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-19
 
 **🧩 What it is:** Twenty-six engineering skills from Addy Osmani covering the whole path of a change - refine the idea, write the spec, plan, build, test, review, ship - each installable on its own.
@@ -1241,7 +1275,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![Security Audit (Cloudflare)](assets/cards/new.svg)
 
-**⭐ Stars:** ~91.2k · **🔗 Link:** [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~91.4k · **🔗 Link:** [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-17
 
 **🧩 What it is:** Cloudflare's coding-agent skill that audits a whole codebase for security defects, then reviews each change in CI against that audit; a six-phase workflow runs isolated agents that reproduce findings in a sandbox. The README publishes what a run costs - a medium repo takes 1-2.5 hours and $17-51 at medium effort - and says findings are strong leads, not proof.
@@ -1257,7 +1291,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![Context Mode](assets/cards/new.svg)
 
-**⭐ Stars:** ~45.3k · **🔗 Link:** [mksglu/context-mode](https://github.com/mksglu/context-mode) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~45.4k · **🔗 Link:** [mksglu/context-mode](https://github.com/mksglu/context-mode) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-21
 
 **🧩 What it is:** A local plugin for coding agents that runs tool calls in a sandbox and keeps the full output in a SQLite index on your machine, handing the agent back only the part it asks for. Its README publishes a before-and-after table - a 300-commit git log drops from 164 KB to 268 B - and the plugin runs with zero telemetry.
@@ -1290,7 +1324,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![Diagram Design](assets/cards/new.svg)
 
-**⭐ Stars:** ~84.7k · **🔗 Link:** [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~84.9k · **🔗 Link:** [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-19
 **📄 Licence:** MIT
 
@@ -1307,7 +1341,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![AI Job Search](assets/cards/new.svg)
 
-**⭐ Stars:** ~77.4k · **🔗 Link:** [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) · **🏷️ Category:** Leads & Sales
+**⭐ Stars:** ~77.5k · **🔗 Link:** [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) · **🏷️ Category:** Leads & Sales
 **🕒 Last push:** 2026-12-21
 **📄 Licence:** MIT
 
@@ -1324,7 +1358,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![llmfit](assets/cards/new.svg)
 
-**⭐ Stars:** ~42.1k · **🔗 Link:** [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~42.2k · **🔗 Link:** [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-21
 **📄 Licence:** MIT
 
@@ -1341,7 +1375,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![LinkedIn MCP Server](assets/cards/new.svg)
 
-**⭐ Stars:** ~4.6k · **🔗 Link:** [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~4.7k · **🔗 Link:** [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-21
 **📄 Licence:** Apache-2.0
 
@@ -1392,7 +1426,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![Gemini API Skills](assets/cards/new.svg)
 
-**⭐ Stars:** ~8.7k · **🔗 Link:** [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~8.8k · **🔗 Link:** [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-18
 **📄 Licence:** Apache-2.0
 
@@ -1409,7 +1443,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![REA (Reverse Engineer Anything)](assets/cards/new.svg)
 
-**⭐ Stars:** ~516k · **🔗 Link:** [morluto/rea](https://github.com/morluto/rea) · **🏷️ Category:** Dev & Skills
+**⭐ Stars:** ~517k · **🔗 Link:** [morluto/rea](https://github.com/morluto/rea) · **🏷️ Category:** Dev & Skills
 **🕒 Last push:** 2026-12-21
 **📄 Licence:** MIT
 
@@ -1596,7 +1630,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![sellbird](assets/cards/sellbird.svg)
 
-**⭐ Stars:** ~13.2k · **🔗 Link:** [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) · **🏷️ Category:** Leads & Sales
+**⭐ Stars:** ~13.3k · **🔗 Link:** [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) · **🏷️ Category:** Leads & Sales
 **🕒 Last push:** 2026-12-19
 
 **🧩 What it is:** Open-source outreach tool: finds companies and decision makers, checks emails, writes and sends cold email, handles replies.
@@ -1612,7 +1646,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![autoclip](assets/cards/autoclip.svg)
 
-**⭐ Stars:** ~25.7k · **🔗 Link:** [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) · **🏷️ Category:** Leads & Sales
+**⭐ Stars:** ~25.8k · **🔗 Link:** [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) · **🏷️ Category:** Leads & Sales
 **🕒 Last push:** 2026-12-21
 
 **🧩 What it is:** A local-first tool that cuts podcasts, interviews and courses into short clips with captions and cover text.
@@ -1630,7 +1664,7 @@ What he added to this repo himself. Not third-party finds, and not counted with 
 
 ![Career Ops](assets/cards/new.svg)
 
-**⭐ Stars:** ~91.6k · **🔗 Link:** [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) · **🏷️ Category:** Leads & Sales
+**⭐ Stars:** ~91.8k · **🔗 Link:** [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) · **🏷️ Category:** Leads & Sales
 **🕒 Last push:** 2026-12-14
 
 **🧩 What it is:** An open-source job search agent: it scans job boards, scores every posting 1-5 against your CV before you apply, then tailors an ATS-friendly CV and cover letter and tracks what you sent.
