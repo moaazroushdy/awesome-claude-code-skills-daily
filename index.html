@@ -68,16 +68,19 @@ function parse(md){
     if(h[1]==='##'){section=h[2].replace(/^[^\w&]+/u,'').trim();return}
     const g=(re)=>{const x=b.match(re);return x?x[1].trim():''};
     const link=g(/Link:\*\*\s*\[[^\]]*\]\(([^)]+)\)/);if(!link)return;
-    out.push({name:h[2].replace(/^[^\w]+/u,'').trim(),cat:g(/Category:\*\*\s*([^\n]+)/)||section,img:g(/!\[[^\]]*\]\(([^)]+)\)/),stars:g(/Stars:\*\*\s*([^·\n]+)/),push:g(/Last push:\*\*\s*([^\n]+)/),link,
+    out.push({name:h[2].replace(/^[^\w]+/u,'').trim(),section,cat:g(/Category:\*\*\s*([^\n]+)/)||section,img:g(/!\[[^\]]*\]\(([^)]+)\)/),stars:g(/Stars:\*\*\s*([^·\n]+)/),push:g(/Last push:\*\*\s*([^\n]+)/),link,
       what:g(/What it is:\*\*\s*([^\n]+)/),use:g(/Use it to:\*\*\s*([^\n]+)/),zip:g(/Download:\s*\[[^\]]*\]\(([^)]+)\)/),ask:g(/Ask Claude:\s*`([^`]+)`/),one:g(/One line:\s*`([^`]+)`/)});
   });return out;
 }
+const cardImg=r=>{const isNew=/\/new\.svg$/.test(r.img||'');return (isNew&&r.section!=="Today's new finds")?'assets/cards/skill.svg':(r.img||'assets/cards/skill.svg')};
 function render(){
   const q=document.getElementById('q').value.toLowerCase();
   const L=ALL.filter(r=>(cat==='All'||r.cat===cat)&&(r.name+r.what+r.use+r.cat).toLowerCase().includes(q));
+  const prio=r=>r.section==="Today's new finds"?0:(r.section==='Pinned'?1:2);
+  L.sort((a,b)=>prio(a)-prio(b));
   const g=document.getElementById('grid');
   if(!L.length){g.innerHTML='<div class="empty">Nothing matches. Try another word.</div>';return}
-  g.innerHTML=L.map((r,i)=>`<article class="item" data-i="${ALL.indexOf(r)}"><img src="${esc(r.img)}" alt="${esc(r.name)}" loading="lazy">
+  g.innerHTML=L.map((r,i)=>`<article class="item" data-i="${ALL.indexOf(r)}"><img src="${esc(cardImg(r))}" alt="${esc(r.name)}" loading="lazy">
   <div class="body"><h3>${esc(r.name)}</h3><div class="meta">⭐ ${esc(r.stars)} · ${esc(r.cat)} · <a href="${esc(r.link)}">GitHub ↗</a></div>${(r.push||r.cat==='Owner updates')?'<div class="meta mrow">'+(r.push?'🕒 Last push '+esc(r.push):'')+(r.cat==='Owner updates'?(r.push?' · ':'')+'👤 Owner':'')+'</div>':''}
   <p>${esc(r.what)}</p><p><b>🎯 Use it to:</b> ${esc(r.use)}</p>
   <div class="tabs"><button class="tab on" data-t="zip">🖱️ Download</button><button class="tab" data-t="ask">💬 Ask Claude</button><button class="tab" data-t="one">⌨️ One line</button></div>
