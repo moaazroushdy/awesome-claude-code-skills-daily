@@ -14,5 +14,4 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}</style>
 <text x="250" y="132" font-size="18" fill="#fff" opacity=".92">Fresh from today&#x27;s scan</text>
 <rect x="250" y="156" width="83" height="32" rx="16" fill="#000" opacity=".28"/>
 <text x="268" y="178" font-size="16" font-weight="700" fill="#fff">★ NEW</text>
-<text x="351" y="178" font-size="15" fill="#fff" opacity=".85">Dev &amp; Skills</text>
 </svg>
